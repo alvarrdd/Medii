@@ -46,8 +46,11 @@ if [ ! -f ".env" ]; then
     exit 1
 fi
 
-# Create data directory if it doesn't exist
-mkdir -p backend/data
+# Verify bundled datasets exist; they are repository-owned and not user-created.
+if [ ! -f "backend/data/armenian_phrase_dataset.csv" ]; then
+    echo "❌ Missing bundled Armenian phrase dataset"
+    exit 1
+fi
 
 # Start the server
 echo "✅ Starting FastAPI server..."

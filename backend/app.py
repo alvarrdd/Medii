@@ -17,6 +17,7 @@ from backend.specialist_mapper import SpecialistMapper
 from backend.preprocessor import SymptomPreprocessor
 from backend.faiss_search import SymptomDiseaseIndexer
 from backend.doctor_directory import DoctorDirectory
+from backend.armenian_phrase_dataset import ArmenianPhraseDataset
 
 # Configure logging
 logging.basicConfig(
@@ -87,6 +88,7 @@ components = {
     "recommendation_engine": None,
     "model_evaluator": None,
     "doctor_directory": None,
+    "armenian_phrase_dataset": None,
 }
 
 
@@ -116,6 +118,14 @@ async def lifespan(app: FastAPI):
             settings.doctors_csv
         )
         logger.info("Doctor directory initialized")
+
+        components["armenian_phrase_dataset"] = ArmenianPhraseDataset(
+            settings.armenian_phrase_dataset_csv
+        )
+        logger.info(
+            "Bundled Armenian phrase dataset initialized: %s rows",
+            components["armenian_phrase_dataset"].count,
+        )
         
         components["sdi"] = SymptomDiseaseIndexer(settings)
         logger.info("Symptom→Disease indexer initialized")
@@ -191,6 +201,7 @@ async def health():
             "specialist_mapper": components["specialist_mapper"] is not None,
             "recommendation_engine": components["recommendation_engine"] is not None,
             "model_evaluator": components["model_evaluator"] is not None,
+            "armenian_phrase_dataset": components["armenian_phrase_dataset"] is not None,
         }
     }
 

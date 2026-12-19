@@ -1,6 +1,12 @@
 # Medi - AI Medical Assistant
 
 Production-ready medical AI assistant with RAG and LLM integration.
+
+<div>
+  <a href="https://alvarrdd.github.io/Medii/" target="_blank" rel="noreferrer">
+    <strong>Open Medi in your browser</strong>
+  </a>
+</div>
  
 ## 🎥 Demo
 
@@ -35,9 +41,6 @@ pip install -r requirements.txt
 cp .env.example .env
 # Edit .env and add your GEMINI_API_KEY
 
-# Create data directory
-mkdir -p backend/data
-
 # Start server
 python -m uvicorn backend.app:app --host 0.0.0.0 --port 8000 --reload
 ```
@@ -57,9 +60,11 @@ cp .env.example .env
 npm run dev
 ```
 
-## Required Data Files
+## Bundled Data Files
 
-Create these CSV files in `backend/data/`:
+The repository includes its datasets under `backend/data/`. Users do not need to create or
+upload datasets. The bundled Armenian phrase data is stored in
+`backend/data/armenian_phrase_dataset.csv` and loaded during backend startup.
 
 ### medical_knowledge.csv
 ```csv

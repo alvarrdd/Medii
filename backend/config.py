@@ -20,6 +20,7 @@ class Settings:
     medical_knowledge_csv: Path = data_dir / "medical_knowledge.csv"
     disease_specialist_csv: Path = data_dir / "disease_specialists.csv"
     doctors_csv: Path = Path(os.getenv("DOCTORS_CSV", str(data_dir / "doctors.csv")))
+    armenian_phrase_dataset_csv: Path = data_dir / "armenian_phrase_dataset.csv"
     faiss_index_path: Path = data_dir / "symptom_index.faiss"
 
     # Default to MiniLM as per project description; allow override via env EMBEDDING_MODEL

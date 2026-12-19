@@ -1,0 +1,1774 @@
+sentence_id,text,emotion,notes,source
+d0001,Ես քեզ չեմ հավատում։,angry,"կարճ, ուղիղ",armenian_dialogue_phrase_pack_v4_200.csv
+d0002,Դու ինձ ինչո՞ւ չասացիր։,hurt,վիրավորված,armenian_dialogue_phrase_pack_v4_200.csv
+d0003,"Սպասիր, ես դեռ չեմ ավարտել։",neutral,բնական խոսակցական,armenian_dialogue_phrase_pack_v4_200.csv
+d0004,Հիմա դրա ժամանակը չէ։,serious,զուսպ,armenian_dialogue_phrase_pack_v4_200.csv
+d0005,Մենք պետք է խոսենք։,serious,"ծանր, հանգիստ",armenian_dialogue_phrase_pack_v4_200.csv
+d0006,Դու հասկանում ես՝ ինչ է կատարվում։,serious,լարված,armenian_dialogue_phrase_pack_v4_200.csv
+d0007,"Ես քեզ խնդրում եմ, մի գնա։",sad,խնդրող,armenian_dialogue_phrase_pack_v4_200.csv
+d0008,Ամեն ինչ լավ է լինելու։,calm,հանգստացնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0009,Մի քիչ սպասիր։,neutral,կարճ,armenian_dialogue_phrase_pack_v4_200.csv
+d0010,Ես հիմա չեմ կարող խոսել։,neutral,բնական,armenian_dialogue_phrase_pack_v4_200.csv
+d0011,Դու նորից նույն բանն ես անում։,angry,զայրացած,armenian_dialogue_phrase_pack_v4_200.csv
+d0012,Ես հոգնել եմ այս ամենից։,sad,հոգնած,armenian_dialogue_phrase_pack_v4_200.csv
+d0013,Լսիր ինձ մի րոպե։,urgent,արագ,armenian_dialogue_phrase_pack_v4_200.csv
+d0014,Դու այստեղ ապահով չես։,scared,լուրջ,armenian_dialogue_phrase_pack_v4_200.csv
+d0015,Մենք պետք է հիմա հեռանանք։,urgent,լարված,armenian_dialogue_phrase_pack_v4_200.csv
+d0016,Մի մոտեցիր նրան։,scared,զգուշացնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0017,Դու լսեցի՞ր դա։,scared,ցածր ձայնով,armenian_dialogue_phrase_pack_v4_200.csv
+d0018,Այստեղ ինչ-որ բան սխալ է։,scared,կասկածով,armenian_dialogue_phrase_pack_v4_200.csv
+d0019,Ես չգիտեմ՝ ինչ անեմ։,sad,շփոթված,armenian_dialogue_phrase_pack_v4_200.csv
+d0020,Ինձ մի թող մենակ։,sad,խնդրող,armenian_dialogue_phrase_pack_v4_200.csv
+d0021,Դու ինձ ցավեցրեցիր։,hurt,"ցածր, ցավով",armenian_dialogue_phrase_pack_v4_200.csv
+d0022,Ես դրա համար չէի եկել։,serious,հիասթափված,armenian_dialogue_phrase_pack_v4_200.csv
+d0023,Արի ամեն ինչ նորից սկսենք։,calm,հաշտվող,armenian_dialogue_phrase_pack_v4_200.csv
+d0024,Ես պարզապես ուզում էի օգնել։,sad,մեղմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0025,Դա քո մեղքը չէ։,calm,հանգստացնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0026,Ես քեզ վաղուց էի սպասում։,neutral,բնական,armenian_dialogue_phrase_pack_v4_200.csv
+d0027,Դու փոխվել ես։,sad,ծանր,armenian_dialogue_phrase_pack_v4_200.csv
+d0028,Ես էլ առաջվանը չեմ։,serious,խորը,armenian_dialogue_phrase_pack_v4_200.csv
+d0029,"Մի ասա, որ չգիտեիր։",angry,կտրուկ,armenian_dialogue_phrase_pack_v4_200.csv
+d0030,Դու շատ լավ գիտեիր։,angry,մեղադրող,armenian_dialogue_phrase_pack_v4_200.csv
+d0031,Ինձ նայիր։,serious,հստակ,armenian_dialogue_phrase_pack_v4_200.csv
+d0032,"Մի վախեցիր, ես այստեղ եմ։",calm,ջերմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0033,Ես քեզ հետ եմ։,calm,վստահեցնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0034,Մենք սրանից էլ ենք դուրս գալու։,calm,ուժ տվող,armenian_dialogue_phrase_pack_v4_200.csv
+d0035,Դու ինձ պետք ես։,sad,անկեղծ,armenian_dialogue_phrase_pack_v4_200.csv
+d0036,Ես չեմ ուզում քեզ կորցնել։,sad,հուզված,armenian_dialogue_phrase_pack_v4_200.csv
+d0037,"Խնդրում եմ, մի լռիր։",sad,խնդրող,armenian_dialogue_phrase_pack_v4_200.csv
+d0038,Ասա ինձ ճշմարտությունը։,serious,ուղիղ,armenian_dialogue_phrase_pack_v4_200.csv
+d0039,Ես պատրաստ եմ լսել։,calm,հանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0040,Դու ինձանից ինչ-որ բան ես թաքցնում։,serious,կասկածով,armenian_dialogue_phrase_pack_v4_200.csv
+d0041,Ո՞ւր է նա։,urgent,"կարճ, լարված",armenian_dialogue_phrase_pack_v4_200.csv
+d0042,Ո՞վ է քեզ սա ասել։,serious,հարցնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0043,Դա հնարավոր չէ։,surprised,զարմացած,armenian_dialogue_phrase_pack_v4_200.csv
+d0044,Ես չեմ հավատում դրան։,surprised,ցածր զարմանք,armenian_dialogue_phrase_pack_v4_200.csv
+d0045,Դու լո՞ւրջ ես ասում։,surprised,բնական,armenian_dialogue_phrase_pack_v4_200.csv
+d0046,"Մի րոպե, ինչպե՞ս թե։",surprised,շփոթված,armenian_dialogue_phrase_pack_v4_200.csv
+d0047,Ես քեզ զանգում էի ամբողջ օրը։,neutral,անհանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0048,Հեռախոսդ ինչո՞ւ չէիր վերցնում։,neutral,հարցնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0049,Ես ճանապարհին եմ։,neutral,կարճ,armenian_dialogue_phrase_pack_v4_200.csv
+d0050,Տասը րոպեից այնտեղ կլինեմ։,neutral,պարզ,armenian_dialogue_phrase_pack_v4_200.csv
+d0051,Մի սկսիր նորից։,annoyed,հոգնած զայրույթ,armenian_dialogue_phrase_pack_v4_200.csv
+d0052,Ես սա արդեն լսել եմ։,annoyed,չոր,armenian_dialogue_phrase_pack_v4_200.csv
+d0053,"Դե իհարկե, ինչպես միշտ։",sarcastic,թեթև հեգնական,armenian_dialogue_phrase_pack_v4_200.csv
+d0054,"Շատ լավ, հիանալի ծրագիր է։",sarcastic,հեգնական,armenian_dialogue_phrase_pack_v4_200.csv
+d0055,"Դու միշտ ամեն ինչ գիտես, չէ՞։",sarcastic,չոր հեգնանք,armenian_dialogue_phrase_pack_v4_200.csv
+d0056,Ես քեզ չեմ մեղադրում։,calm,անկեղծ,armenian_dialogue_phrase_pack_v4_200.csv
+d0057,Բայց դա ինձ ցավ է պատճառում։,sad,հանգիստ տխուր,armenian_dialogue_phrase_pack_v4_200.csv
+d0058,Ես ուղղակի ուզում եմ հասկանալ։,neutral,հաշտ,armenian_dialogue_phrase_pack_v4_200.csv
+d0059,Ի՞նչ ես ուզում ինձանից։,serious,լարված,armenian_dialogue_phrase_pack_v4_200.csv
+d0060,Դու արդեն որոշե՞լ ես։,neutral,մեղմ հարց,armenian_dialogue_phrase_pack_v4_200.csv
+d0061,Ես ընտրություն չունեմ։,serious,ծանր,armenian_dialogue_phrase_pack_v4_200.csv
+d0062,Միշտ ընտրություն կա։,calm,վստահ,armenian_dialogue_phrase_pack_v4_200.csv
+d0063,Դու չես հասկանում։,sad,հուսահատ,armenian_dialogue_phrase_pack_v4_200.csv
+d0064,Հենց դրա համար եմ այստեղ։,calm,հանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0065,Մի փակիր դուռը։,urgent,կտրուկ,armenian_dialogue_phrase_pack_v4_200.csv
+d0066,Նա գալիս է։,scared,"ցածր, արագ",armenian_dialogue_phrase_pack_v4_200.csv
+d0067,Լույսը անջատիր։,whisper,շշուկով,armenian_dialogue_phrase_pack_v4_200.csv
+d0068,Մի ձայն հանիր։,whisper,լարված շշուկ,armenian_dialogue_phrase_pack_v4_200.csv
+d0069,Նա մեզ կլսի։,whisper,վախեցած,armenian_dialogue_phrase_pack_v4_200.csv
+d0070,Հիմա վազիր։,urgent,արագ,armenian_dialogue_phrase_pack_v4_200.csv
+d0071,Ես չեմ կարող թողնել նրան։,sad,հուզված,armenian_dialogue_phrase_pack_v4_200.csv
+d0072,"Եթե մնաս, երկուսս էլ կկորենք։",urgent,դրամատիկ,armenian_dialogue_phrase_pack_v4_200.csv
+d0073,Ես խոստացել եմ վերադառնալ։,serious,վճռական,armenian_dialogue_phrase_pack_v4_200.csv
+d0074,Այդ խոստումը քեզ կսպանի։,serious,ծանր,armenian_dialogue_phrase_pack_v4_200.csv
+d0075,Ես վախենում եմ։,scared,անկեղծ,armenian_dialogue_phrase_pack_v4_200.csv
+d0076,Ես էլ եմ վախենում։,scared,ցածր,armenian_dialogue_phrase_pack_v4_200.csv
+d0077,Բայց մենք չենք հանձնվելու։,serious,ուժեղ,armenian_dialogue_phrase_pack_v4_200.csv
+d0078,Դու մենակ չես։,calm,ջերմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0079,Նայիր ինձ ու շնչիր։,calm,հանգստացնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0080,"Լավ, ես քեզ վստահում եմ։",calm,հանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0081,"Ես չէի ուզում, որ այսպես լիներ։",sad,մեղավոր,armenian_dialogue_phrase_pack_v4_200.csv
+d0082,Բայց արդեն ուշ է։,sad,ծանր,armenian_dialogue_phrase_pack_v4_200.csv
+d0083,"Ոչ, դեռ ուշ չէ։",urgent,հույսով,armenian_dialogue_phrase_pack_v4_200.csv
+d0084,Մենք կարող ենք դա ուղղել։,calm,համոզող,armenian_dialogue_phrase_pack_v4_200.csv
+d0085,Դու ինձ թողեցիր այնտեղ։,hurt,վիրավորված,armenian_dialogue_phrase_pack_v4_200.csv
+d0086,Ես փորձեցի վերադառնալ։,sad,պաշտպանվող,armenian_dialogue_phrase_pack_v4_200.csv
+d0087,Դա բավարար չէր։,hurt,ցածր,armenian_dialogue_phrase_pack_v4_200.csv
+d0088,Գիտեմ։,sad,"կարճ, մեղավոր",armenian_dialogue_phrase_pack_v4_200.csv
+d0089,Ես ամեն օր մտածում եմ դրա մասին։,sad,ծանր,armenian_dialogue_phrase_pack_v4_200.csv
+d0090,Ինձ ներիր։,sad,անկեղծ,armenian_dialogue_phrase_pack_v4_200.csv
+d0091,Ես չգիտեմ՝ կարող եմ արդյոք։,sad,հանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0092,Ես կսպասեմ։,calm,մեղմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0093,"Ինչ ուզում ես ասա, բայց ես գնալու եմ։",serious,վճռական,armenian_dialogue_phrase_pack_v4_200.csv
+d0094,Դա խելագարություն է։,angry,զայրացած,armenian_dialogue_phrase_pack_v4_200.csv
+d0095,"Գուցե, բայց դա միակ ճանապարհն է։",serious,հանգիստ վճռական,armenian_dialogue_phrase_pack_v4_200.csv
+d0096,Ես քեզ հետ եմ գալիս։,serious,որոշված,armenian_dialogue_phrase_pack_v4_200.csv
+d0097,"Ոչ, դու այստեղ ես մնում։",angry,հրամայական,armenian_dialogue_phrase_pack_v4_200.csv
+d0098,Դու չես կարող ինձ կանգնեցնել։,angry,վճռական,armenian_dialogue_phrase_pack_v4_200.csv
+d0099,Ես չեմ էլ պատրաստվում։,serious,սառը,armenian_dialogue_phrase_pack_v4_200.csv
+d0100,Պարզապես զգույշ եղիր։,calm,մեղմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0101,Ես քեզ սիրում եմ։,warm,անկեղծ,armenian_dialogue_phrase_pack_v4_200.csv
+d0102,Ես էլ քեզ։,warm,մեղմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0103,Դու իմ կյանքը փոխեցիր։,warm,հուզված,armenian_dialogue_phrase_pack_v4_200.csv
+d0104,Ես երբեք սա չեմ մոռանա։,warm,հանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0105,"Շնորհակալ եմ, որ մնացիր։",warm,անկեղծ,armenian_dialogue_phrase_pack_v4_200.csv
+d0106,Ես միշտ կմնամ։,warm,վստահ,armenian_dialogue_phrase_pack_v4_200.csv
+d0107,"Դա ամենագեղեցիկ բանն է, որ լսել եմ։",happy,ջերմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0108,Ես այնքան ուրախ եմ քեզ համար։,happy,բնական ուրախ,armenian_dialogue_phrase_pack_v4_200.csv
+d0109,Դու դա իսկապես արեցիր։,happy,հպարտ,armenian_dialogue_phrase_pack_v4_200.csv
+d0110,"Ես գիտեի, որ կարող ես։",happy,ոգևորող,armenian_dialogue_phrase_pack_v4_200.csv
+d0111,Արի գնանք այստեղից։,neutral,բնական,armenian_dialogue_phrase_pack_v4_200.csv
+d0112,Մի քիչ օդ է պետք։,neutral,հոգնած,armenian_dialogue_phrase_pack_v4_200.csv
+d0113,Ես կարճ ժամանակով դուրս կգամ։,neutral,պարզ,armenian_dialogue_phrase_pack_v4_200.csv
+d0114,"Եթե պետք լինեմ, զանգիր։",neutral,հանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0115,Ես մոտակայքում կլինեմ։,neutral,վստահեցնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0116,Դու լավ ես։,calm,հանգստացնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0117,"Չէ, ես լավ չեմ։",sad,անկեղծ,armenian_dialogue_phrase_pack_v4_200.csv
+d0118,Ուզո՞ւմ ես պատմել։,calm,մեղմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0119,Չգիտեմ որտեղից սկսել։,sad,շփոթված,armenian_dialogue_phrase_pack_v4_200.csv
+d0120,"Սկսիր այնտեղից, որտեղ ցավում է։",calm,ջերմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0121,Այդ անունը այստեղ մի տուր։,angry,"սառը, կտրուկ",armenian_dialogue_phrase_pack_v4_200.csv
+d0122,Ես ամբողջ գիշեր չեմ քնել։,sad,հոգնած,armenian_dialogue_phrase_pack_v4_200.csv
+d0123,Դու հիմա ինձ չես լսում։,hurt,վիրավորված,armenian_dialogue_phrase_pack_v4_200.csv
+d0124,Մեր միջև ինչ-որ բան կոտրվեց։,sad,"ցածր, ծանր",armenian_dialogue_phrase_pack_v4_200.csv
+d0125,Ես քեզ փնտրում էի ամբողջ քաղաքում։,urgent,շնչակտուր,armenian_dialogue_phrase_pack_v4_200.csv
+d0126,"Եթե հիմա գնաս, այլևս հետ չես գա։",serious,դրամատիկ,armenian_dialogue_phrase_pack_v4_200.csv
+d0127,"Մի ձևացրու, թե սա քեզ համար կարևոր չէ։",angry,մեղադրող,armenian_dialogue_phrase_pack_v4_200.csv
+d0128,Ես քո աչքերում նույն մարդուն չեմ տեսնում։,sad,խորը,armenian_dialogue_phrase_pack_v4_200.csv
+d0129,Նա մեզ երկուսիս էլ խաբել է։,serious,բացահայտող,armenian_dialogue_phrase_pack_v4_200.csv
+d0130,"Սա այն չէ, ինչ դու կարծում ես։",urgent,պաշտպանվող,armenian_dialogue_phrase_pack_v4_200.csv
+d0131,Ես ժամանակ չունեմ բացատրելու։,urgent,արագ,armenian_dialogue_phrase_pack_v4_200.csv
+d0132,Բանալիները ինձ մոտ չեն։,scared,անհանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0133,"Նա գիտի, որ մենք այստեղ ենք։",scared,ցածր,armenian_dialogue_phrase_pack_v4_200.csv
+d0134,Դուռը ներսից փակված էր։,scared,լարված,armenian_dialogue_phrase_pack_v4_200.csv
+d0135,Քեզ ովքե՞ր էին հետևում։,serious,հարցաքննող,armenian_dialogue_phrase_pack_v4_200.csv
+d0136,Ես դա պատահաբար չգտա։,serious,կասկածելի,armenian_dialogue_phrase_pack_v4_200.csv
+d0137,Դու պետք է սա տեսնես։,urgent,լարված,armenian_dialogue_phrase_pack_v4_200.csv
+d0138,Մի դիպչիր դրան։,scared,կտրուկ,armenian_dialogue_phrase_pack_v4_200.csv
+d0139,"Նա ստում է, ու դու դա գիտես։",angry,մեղադրող,armenian_dialogue_phrase_pack_v4_200.csv
+d0140,Ես ուզում էի քեզ պաշտպանել։,sad,մեղավոր,armenian_dialogue_phrase_pack_v4_200.csv
+d0141,Ինձ պետք չէր քո պաշտպանությունը։,angry,վիրավորված,armenian_dialogue_phrase_pack_v4_200.csv
+d0142,Դա ինձանից թաքցնելու իրավունք չունեիր։,angry,կտրուկ,armenian_dialogue_phrase_pack_v4_200.csv
+d0143,"Ես դա արեցի, որովհետև վախեցա։",sad,անկեղծ,armenian_dialogue_phrase_pack_v4_200.csv
+d0144,Վախը արդարացում չէ։,serious,սառը,armenian_dialogue_phrase_pack_v4_200.csv
+d0145,Նա երբեք չէր ների մեզ։,sad,ծանր,armenian_dialogue_phrase_pack_v4_200.csv
+d0146,Գուցե դրա համար էլ պետք է ճշմարտությունն ասենք։,serious,հանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0147,Ես չեմ ուզում նորից փախչել։,sad,հոգնած,armenian_dialogue_phrase_pack_v4_200.csv
+d0148,Այս անգամ մենք չենք փախչում։,serious,վճռական,armenian_dialogue_phrase_pack_v4_200.csv
+d0149,Դու ինձ խոստացար։,hurt,վիրավորված,armenian_dialogue_phrase_pack_v4_200.csv
+d0150,"Ես խոստացա փորձել, ոչ թե հաղթել։",sad,մեղմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0151,Ամեն ինչ սկսվեց այն գիշեր։,serious,պատմողական,armenian_dialogue_phrase_pack_v4_200.csv
+d0152,Ես դեռ հիշում եմ նրա ձայնը։,sad,խորը,armenian_dialogue_phrase_pack_v4_200.csv
+d0153,Դա երազ չէր։,scared,ցածր,armenian_dialogue_phrase_pack_v4_200.csv
+d0154,"Եթե դա երազ չէր, ուրեմն մենք վտանգի մեջ ենք։",scared,լարված,armenian_dialogue_phrase_pack_v4_200.csv
+d0155,"Նա անունս ասաց, բայց ես նրան չէի ճանաչում։",scared,կասկածով,armenian_dialogue_phrase_pack_v4_200.csv
+d0156,Քեզ ինչ-որ մեկը զանգե՞լ է։,neutral,հարցնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0157,Այդ համարը անծանոթ էր։,serious,կասկածով,armenian_dialogue_phrase_pack_v4_200.csv
+d0158,"Մի պատասխանիր, եթե նորից զանգի։",urgent,զգուշացնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0159,"Ես չեմ սիրում, երբ ինձ հրամայում են։",annoyed,չոր,armenian_dialogue_phrase_pack_v4_200.csv
+d0160,"Ես քեզ չեմ հրամայում, ես փորձում եմ փրկել։",urgent,համոզող,armenian_dialogue_phrase_pack_v4_200.csv
+d0161,Դու միշտ այդպես ես ասում։,hurt,հոգնած,armenian_dialogue_phrase_pack_v4_200.csv
+d0162,Այս անգամ ամեն ինչ ուրիշ է։,serious,վճռական,armenian_dialogue_phrase_pack_v4_200.csv
+d0163,"Ես քո կողքին էի, երբ ոչ ոք չկար։",hurt,վիրավորված,armenian_dialogue_phrase_pack_v4_200.csv
+d0164,"Ու հիմա ուզում ես, որ ես հավատա՞մ քեզ։",angry,կասկածով,armenian_dialogue_phrase_pack_v4_200.csv
+d0165,Ես ոչինչ չունեմ ապացուցելու։,serious,սառը,armenian_dialogue_phrase_pack_v4_200.csv
+d0166,"Ունե՛ս, եթե ուզում ես մնալ այստեղ։",angry,հրամայական,armenian_dialogue_phrase_pack_v4_200.csv
+d0167,"Նա երեխա է, նրան մի խառնիր սրա մեջ։",serious,պաշտպանող,armenian_dialogue_phrase_pack_v4_200.csv
+d0168,"Արդեն ուշ է, նա ամեն ինչ լսել է։",sad,ծանր,armenian_dialogue_phrase_pack_v4_200.csv
+d0169,Ես պետք է գնամ նրա հետևից։,urgent,լարված,armenian_dialogue_phrase_pack_v4_200.csv
+d0170,"Եթե դուրս գաս, քեզ կբռնեն։",scared,զգուշացնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0171,Ես չեմ կարող նստել ու սպասել։,urgent,անհամբեր,armenian_dialogue_phrase_pack_v4_200.csv
+d0172,Երբեմն սպասելն էլ է պայքար։,calm,հանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0173,"Դա գեղեցիկ է հնչում, բայց չի օգնում։",sarcastic,ցավոտ հեգնանք,armenian_dialogue_phrase_pack_v4_200.csv
+d0174,"Ես գիտեմ, որ հեշտ չէ։",calm,մեղմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0175,Դու ոչինչ չգիտես։,angry,կտրուկ,armenian_dialogue_phrase_pack_v4_200.csv
+d0176,"Գուցե ոչ, բայց ես այստեղ եմ։",calm,հաշտ,armenian_dialogue_phrase_pack_v4_200.csv
+d0177,Մի քիչ մոտ արի։,warm,մեղմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0178,Ես մրսում եմ։,sad,ցածր,armenian_dialogue_phrase_pack_v4_200.csv
+d0179,Վերցրու բաճկոնս։,warm,հոգատար,armenian_dialogue_phrase_pack_v4_200.csv
+d0180,Դու միշտ այդպես ես անում։,warm,ժպիտով,armenian_dialogue_phrase_pack_v4_200.csv
+d0181,Ինչպե՞ս։,neutral,կարճ հարց,armenian_dialogue_phrase_pack_v4_200.csv
+d0182,"Փրկում ես ինձ, հետո ձևացնում, թե ոչինչ չի եղել։",warm,հուզված,armenian_dialogue_phrase_pack_v4_200.csv
+d0183,Գուցե ես ուղղակի լավ եմ ձևացնում։,sarcastic,թեթև,armenian_dialogue_phrase_pack_v4_200.csv
+d0184,"Չէ, դու ուղղակի վատ ես ստում։",happy,խաղային,armenian_dialogue_phrase_pack_v4_200.csv
+d0185,Վերջապես ժպտացիր։,happy,ջերմ,armenian_dialogue_phrase_pack_v4_200.csv
+d0186,Մի վարժվիր դրան։,sarcastic,խաղային,armenian_dialogue_phrase_pack_v4_200.csv
+d0187,Ես արդեն ուշացել եմ։,neutral,բնական,armenian_dialogue_phrase_pack_v4_200.csv
+d0188,Քեզ ո՞ւր է պետք հասնել։,neutral,հարցնող,armenian_dialogue_phrase_pack_v4_200.csv
+d0189,"Այնտեղ, որտեղից ամեն ինչ սկսվեց։",serious,խորհրդավոր,armenian_dialogue_phrase_pack_v4_200.csv
+d0190,Դու միշտ այդպես դրամատիկ ես խոսում։,sarcastic,թեթև,armenian_dialogue_phrase_pack_v4_200.csv
+d0191,Դա իմ միակ տաղանդն է։,sarcastic,չոր,armenian_dialogue_phrase_pack_v4_200.csv
+d0192,"Չէ, դու նաև լավ ես անհետանում։",hurt,վիրավորված,armenian_dialogue_phrase_pack_v4_200.csv
+d0193,Ես չէի ուզում անհետանալ։,sad,պաշտպանվող,armenian_dialogue_phrase_pack_v4_200.csv
+d0194,Բայց արեցիր։,hurt,"կարճ, ծանր",armenian_dialogue_phrase_pack_v4_200.csv
+d0195,Այդ օրը ես ուրիշ ելք չունեի։,sad,մեղավոր,armenian_dialogue_phrase_pack_v4_200.csv
+d0196,Միշտ ելք կա։,serious,հանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+d0197,Ոչ այն ժամանակ։,sad,ցածր,armenian_dialogue_phrase_pack_v4_200.csv
+d0198,Ուրեմն հիմա ասա՝ ինչ եղավ։,serious,պահանջող,armenian_dialogue_phrase_pack_v4_200.csv
+d0199,"Եթե ասեմ, դու ինձ այլևս նույն աչքերով չես նայի։",sad,վախով,armenian_dialogue_phrase_pack_v4_200.csv
+d0200,Գուցե հենց դրա համար էլ պետք է ասես։,serious,հանգիստ,armenian_dialogue_phrase_pack_v4_200.csv
+n0001,Ես արդեն ճանապարհին եմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0002,Տասը րոպեից տեղում կլինեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0003,Ես քեզ հետո կզանգեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0004,Հիմա հարմար պահ չէ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0005,Մի քիչ ուշ կգամ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0006,Ես ամեն ինչ պատրաստել եմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0007,Փաստաթղթերը սեղանի վրա են։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0008,Դուռը բաց է մնացել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0009,Լույսերը դեռ վառ են։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0010,Հեռախոսս լիցք չունի։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0011,Ես հասցեն ուղարկել եմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0012,Մենք այստեղ երկար չենք մնա։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0013,Այսօր շատ գործ ունեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0014,Դու կարող ես նստել այստեղ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0015,Ես մի բաժակ ջուր կբերեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0016,Մեքենան դրսում է։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0017,Նա մի քանի րոպեից կգա։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0018,Ես դա երեկ եմ լսել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0019,Ամեն ինչ նույն տեղում է։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0020,Ես պարզապես հարցրեցի։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0021,Դա իմ պայուսակում է։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0022,Բանալիները դռան կողքին են։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0023,Ես արդեն վճարել եմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0024,Նա ինձ ոչինչ չասաց։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0025,Ես միայն մի բան եմ ուզում հասկանալ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0026,Դու այսօր շատ լուռ ես։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0027,Ես քեզ չեմ խանգարի։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0028,Արի հետո շարունակենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0029,Ես քեզ սպասում էի։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0030,Դա այնքան էլ պարզ չէ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0031,Ես քո տեղը չէի շտապի։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0032,Այս հարցը հետո կքննարկենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0033,Դու կարող ես ինձ վստահել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0034,Ես չեմ փոխել որոշումս։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0035,Նա ինձ ծանոթ է թվում։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0036,Մենք արդեն ուշանում ենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0037,Ես սուրճ չեմ ուզում։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0038,Այսօր տուն շուտ կգնամ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0039,Նա ամբողջ օրը զանգում էր։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0040,Ես մի փոքր կհանգստանամ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0041,"Լավ, ես դա արդեն արել եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0042,"Լավ, ես քեզ հասկանում եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0043,"Լավ, մենք կարող ենք սպասել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0044,"Լավ, դա կարևոր հարց է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0045,"Լավ, ես չեմ ուզում վիճել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0046,"Լավ, դու ճիշտ ես ասում։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0047,"Լավ, նա դեռ չի պատասխանել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0048,"Լավ, մենք ժամանակ ունենք։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0049,"Լավ, ամեն ինչ իր տեղում է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0050,"Լավ, ես դրան համաձայն եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0051,"Լավ, դա ինձ համար նորություն չէ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0052,"Լավ, ես պատրաստ եմ լսել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0053,"Գիտես, ես դա արդեն արել եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0054,"Գիտես, ես քեզ հասկանում եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0055,"Գիտես, մենք կարող ենք սպասել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0056,"Գիտես, դա կարևոր հարց է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0057,"Գիտես, ես չեմ ուզում վիճել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0058,"Գիտես, դու ճիշտ ես ասում։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0059,"Գիտես, նա դեռ չի պատասխանել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0060,"Գիտես, մենք ժամանակ ունենք։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0061,"Գիտես, ամեն ինչ իր տեղում է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0062,"Գիտես, ես դրան համաձայն եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0063,"Գիտես, դա ինձ համար նորություն չէ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0064,"Գիտես, ես պատրաստ եմ լսել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0065,"Ի դեպ, ես դա արդեն արել եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0066,"Ի դեպ, ես քեզ հասկանում եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0067,"Ի դեպ, մենք կարող ենք սպասել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0068,"Ի դեպ, դա կարևոր հարց է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0069,"Ի դեպ, ես չեմ ուզում վիճել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0070,"Ի դեպ, դու ճիշտ ես ասում։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0071,"Ի դեպ, նա դեռ չի պատասխանել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0072,"Ի դեպ, մենք ժամանակ ունենք։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0073,"Ի դեպ, ամեն ինչ իր տեղում է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0074,"Ի դեպ, ես դրան համաձայն եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0075,"Ի դեպ, դա ինձ համար նորություն չէ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0076,"Ի դեպ, ես պատրաստ եմ լսել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0077,"Հիմա, ես դա արդեն արել եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0078,"Հիմա, ես քեզ հասկանում եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0079,"Հիմա, մենք կարող ենք սպասել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0080,"Հիմա, դա կարևոր հարց է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0081,"Հիմա, ես չեմ ուզում վիճել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0082,"Հիմա, դու ճիշտ ես ասում։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0083,"Հիմա, նա դեռ չի պատասխանել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0084,"Հիմա, մենք ժամանակ ունենք։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0085,"Հիմա, ամեն ինչ իր տեղում է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0086,"Հիմա, ես դրան համաձայն եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0087,"Հիմա, դա ինձ համար նորություն չէ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0088,"Հիմա, ես պատրաստ եմ լսել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0089,"Եթե անկեղծ, ես դա արդեն արել եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0090,"Եթե անկեղծ, ես քեզ հասկանում եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0091,"Եթե անկեղծ, մենք կարող ենք սպասել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0092,"Եթե անկեղծ, դա կարևոր հարց է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0093,"Եթե անկեղծ, ես չեմ ուզում վիճել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0094,"Եթե անկեղծ, դու ճիշտ ես ասում։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0095,"Եթե անկեղծ, նա դեռ չի պատասխանել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0096,"Եթե անկեղծ, մենք ժամանակ ունենք։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0097,"Եթե անկեղծ, ամեն ինչ իր տեղում է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0098,"Եթե անկեղծ, ես դրան համաձայն եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0099,"Եթե անկեղծ, դա ինձ համար նորություն չէ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0100,"Եթե անկեղծ, ես պատրաստ եմ լսել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0101,"Մեկ րոպե, ես դա արդեն արել եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0102,"Մեկ րոպե, ես քեզ հասկանում եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0103,"Մեկ րոպե, մենք կարող ենք սպասել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0104,"Մեկ րոպե, դա կարևոր հարց է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0105,"Մեկ րոպե, ես չեմ ուզում վիճել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0106,"Մեկ րոպե, դու ճիշտ ես ասում։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0107,"Մեկ րոպե, նա դեռ չի պատասխանել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0108,"Մեկ րոպե, մենք ժամանակ ունենք։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0109,"Մեկ րոպե, ամեն ինչ իր տեղում է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0110,"Մեկ րոպե, ես դրան համաձայն եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0111,"Մեկ րոպե, դա ինձ համար նորություն չէ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0112,"Մեկ րոպե, ես պատրաստ եմ լսել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0113,"Նայիր, ես դա արդեն արել եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0114,"Նայիր, ես քեզ հասկանում եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0115,"Նայիր, մենք կարող ենք սպասել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0116,"Նայիր, դա կարևոր հարց է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0117,"Նայիր, ես չեմ ուզում վիճել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0118,"Նայիր, դու ճիշտ ես ասում։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0119,"Նայիր, նա դեռ չի պատասխանել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0120,"Նայիր, մենք ժամանակ ունենք։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0121,"Նայիր, ամեն ինչ իր տեղում է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0122,"Նայիր, ես դրան համաձայն եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0123,"Նայիր, դա ինձ համար նորություն չէ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0124,"Նայիր, ես պատրաստ եմ լսել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0125,"Լսիր, ես դա արդեն արել եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0126,"Լսիր, ես քեզ հասկանում եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0127,"Լսիր, մենք կարող ենք սպասել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0128,"Լսիր, դա կարևոր հարց է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0129,"Լսիր, ես չեմ ուզում վիճել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0130,"Լսիր, դու ճիշտ ես ասում։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0131,"Լսիր, նա դեռ չի պատասխանել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0132,"Լսիր, մենք ժամանակ ունենք։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0133,"Լսիր, ամեն ինչ իր տեղում է։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0134,"Լսիր, ես դրան համաձայն եմ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0135,"Լսիր, դա ինձ համար նորություն չէ։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0136,"Լսիր, ես պատրաստ եմ լսել։",neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0137,Դու իմ հեռախոսը տեսե՞լ ես։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0138,Դու բանալիները տեսե՞լ ես։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0139,Դու նրան այսօր տեսե՞լ ես։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0140,Դու սա արդեն կարդացե՞լ ես։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0141,Դու ինձ երեկ զանգեցի՞ր։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0142,Դու այսօր ազատ ե՞ս։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0143,Դու հասցեն հիշո՞ւմ ես։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0144,Դու կարող ես մի քիչ սպասե՞լ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0145,Դու սուրճ ուզո՞ւմ ես։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0146,Դու գիտե՞ս նա որտեղ է։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0147,Դու ինձ լսո՞ւմ ես։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0148,Դու սա քեզ հետ կվերցնե՞ս։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0149,Դու վաղը գալո՞ւ ես։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0151,Դու տուն գնալո՞ւ ես։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0152,Դու ինձ կօգնե՞ս։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0153,Դու պատուհանը կփակե՞ս։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0154,Դու դուռը կբացե՞ս։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0155,Դու մի րոպե ունե՞ս։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0156,Դու գիտե՞ս ինչի մասին եմ խոսում։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0157,Կարող ես այստեղ նստել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0158,Կարող ես ինձ զանգել հետո։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0159,Կարող ես մի քիչ սպասել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0160,Կարող ես դուռը փակել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0161,Կարող ես պատուհանը բացել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0162,Կարող ես սա վերցնել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0163,Կարող ես նրան ասել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0164,Կարող ես ինձ լսել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0165,Կարող ես հանգիստ խոսել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0166,Կարող ես հիմա գնալ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0167,Կարող ես վաղը վերադառնալ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0168,Կարող ես ինձ հետ գալ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0169,Կարող ես սա այստեղ թողնել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0170,Կարող ես մի պահ լռել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0171,Կարող ես ինձ նայել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0172,Կարող ես պատմել սկզբից։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0173,Կարող ես սպասել դրսում։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0174,Կարող ես լույսը վառել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0175,Կարող ես հեռախոսդ տալ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0176,Կարող ես հասցեն ուղարկել։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0177,Ես պետք է գնամ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0178,Ես պետք է զանգեմ նրան։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0179,Ես պետք է մտածեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0180,Ես պետք է ստուգեմ դա։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0181,Ես պետք է մի բան ասեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0182,Ես պետք է տուն վերադառնամ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0183,Ես պետք է սա ավարտեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0184,Ես պետք է քեզ հետ խոսեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0185,Ես պետք է նրան գտնեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0186,Ես պետք է մի քիչ հանգստանամ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0187,Ես պետք է բացատրեմ ամեն ինչ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0188,Ես պետք է ճշտեմ հասցեն։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0189,Ես պետք է մեքենան վերցնեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0190,Ես պետք է փաստաթղթերը բերեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0191,Ես պետք է այսօր շուտ գնամ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0192,Ես պետք է հիմա որոշեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0193,Ես պետք է քեզ մի բան խնդրեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0194,Ես պետք է նորից փորձեմ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0195,Ես պետք է սպասեմ պատասխանին։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0196,Ես պետք է այստեղ մնամ։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0197,Արի հետո խոսենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0198,Արի մի քիչ քայլենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0199,Արի հանգիստ մտածենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0200,Արի այստեղ սպասենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0201,Արի սուրճ խմենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0202,Արի նորից սկսենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0203,Արի այսօր չվիճենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0204,Արի սա պահենք մեզ համար։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0205,Արի նրան չխանգարենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0206,Արի մի պահ լռենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0207,Արի տուն գնանք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0208,Արի հարցնենք նրան։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0209,Արի ամեն ինչ հերթով անենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0210,Արի դուռը փակենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0211,Արի հիմա որոշում չընդունենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0212,Արի մի փոքր սպասենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0213,Արի ճանապարհին խոսենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0214,Արի լույսերը անջատենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0215,Արի սենյակը ստուգենք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0216,Արի նրան ժամանակ տանք։,neutral,բնական խոսակցական,armenian_natural_phrase_pack_1000_v3.csv
+n0219,Սա խաղ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0221,Ես քեզանից ճշմարտություն եմ ուզում։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0222,Այստեղ ինչ-որ բան սխալ է։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0224,Ես այլևս չեմ կարող ձևացնել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0225,Այս խոսակցությունը վաղուց պետք է լիներ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0226,Դու պետք է ընտրություն անես։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0227,Մենք չենք կարող այսպես շարունակել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0228,Ես քեզ վերջին անգամ եմ հարցնում։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0229,Դա սովորական սխալ չէր։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0230,Դու գիտեիր հետևանքները։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0231,Ես չեմ ուզում լսել արդարացումներ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0232,Այդ որոշումը ամեն ինչ փոխեց։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0233,Ես պետք է իմանամ՝ ում կողմն ես։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0234,Քո լռությունը արդեն պատասխան է։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0235,Մենք ժամանակ ենք կորցնում։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0236,Սա մեր վերջին հնարավորությունն է։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0237,Ես չեմ պատրաստվում ետ կանգնել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0238,Դու պետք է ինձ վստահես։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0239,Այստեղից հետդարձ չկա։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0240,"Ես ուզում եմ, որ ուշադիր լսես։",serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0241,Դա միայն քո մասին չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0242,Մենք բոլորս դրա համար կվճարենք։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0243,Դու չես տեսնում ամբողջ պատկերը։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0244,Ես քեզ խնդրում եմ լուրջ վերաբերվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0245,Նա մեզանից առաջ է մտածել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0246,"Եթե սխալվենք, երկրորդ հնարավորություն չի լինի։",serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0247,Հիմա ամեն ինչ փոխվել է և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0248,Հիմա ամեն ինչ փոխվել է առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0249,Հիմա ամեն ինչ փոխվել է մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0250,Հիմա ամեն ինչ փոխվել է ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0251,Հիմա ամեն ինչ փոխվել է եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0252,Հիմա ամեն ինչ փոխվել է մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0253,Հիմա մենք այլ ելք չունենք և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0254,Հիմա մենք այլ ելք չունենք առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0255,Հիմա մենք այլ ելք չունենք մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0256,Հիմա մենք այլ ելք չունենք ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0257,Հիմա մենք այլ ելք չունենք եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0258,Հիմա մենք այլ ելք չունենք մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0259,Հիմա ես չեմ կարող լռել և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0260,Հիմա ես չեմ կարող լռել առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0261,Հիմա ես չեմ կարող լռել մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0262,Հիմա ես չեմ կարող լռել ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0263,Հիմա ես չեմ կարող լռել եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0264,Հիմա ես չեմ կարող լռել մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0265,Հիմա նա մեզ չի հավատում և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0266,Հիմա նա մեզ չի հավատում առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0267,Հիմա նա մեզ չի հավատում մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0268,Հիմա նա մեզ չի հավատում ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0269,Հիմա նա մեզ չի հավատում եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0270,Հիմա նա մեզ չի հավատում մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0271,Հիմա դա վտանգավոր է և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0272,Հիմա դա վտանգավոր է առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0273,Հիմա դա վտանգավոր է մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0274,Հիմա դա վտանգավոր է ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0275,Հիմա դա վտանգավոր է եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0276,Հիմա դա վտանգավոր է մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0277,Հիմա այս որոշումը կարևոր է և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0278,Հիմա այս որոշումը կարևոր է առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0279,Հիմա այս որոշումը կարևոր է մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0280,Հիմա այս որոշումը կարևոր է ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0281,Հիմա այս որոշումը կարևոր է եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0282,Հիմա այս որոշումը կարևոր է մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0283,Հիմա դու միայն քեզ չես վնասում և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0284,Հիմա դու միայն քեզ չես վնասում առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0285,Հիմա դու միայն քեզ չես վնասում մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0286,Հիմա դու միայն քեզ չես վնասում ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0287,Հիմա դու միայն քեզ չես վնասում եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0288,Հիմա դու միայն քեզ չես վնասում մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0289,Հիմա ես պատասխան եմ ուզում և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0290,Հիմա ես պատասխան եմ ուզում առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0291,Հիմա ես պատասխան եմ ուզում մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0292,Հիմա ես պատասխան եմ ուզում ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0293,Հիմա ես պատասխան եմ ուզում եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0294,Հիմա ես պատասխան եմ ուզում մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0295,Այս անգամ ամեն ինչ փոխվել է և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0296,Այս անգամ ամեն ինչ փոխվել է առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0297,Այս անգամ ամեն ինչ փոխվել է մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0298,Այս անգամ ամեն ինչ փոխվել է ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0299,Այս անգամ ամեն ինչ փոխվել է եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0300,Այս անգամ ամեն ինչ փոխվել է մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0301,Այս անգամ մենք այլ ելք չունենք և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0302,Այս անգամ մենք այլ ելք չունենք առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0303,Այս անգամ մենք այլ ելք չունենք մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0304,Այս անգամ մենք այլ ելք չունենք ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0305,Այս անգամ մենք այլ ելք չունենք եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0306,Այս անգամ մենք այլ ելք չունենք մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0307,Այս անգամ ես չեմ կարող լռել և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0308,Այս անգամ ես չեմ կարող լռել առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0309,Այս անգամ ես չեմ կարող լռել մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0310,Այս անգամ ես չեմ կարող լռել ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0311,Այս անգամ ես չեմ կարող լռել եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0312,Այս անգամ ես չեմ կարող լռել մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0313,Այս անգամ նա մեզ չի հավատում և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0314,Այս անգամ նա մեզ չի հավատում առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0315,Այս անգամ նա մեզ չի հավատում մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0316,Այս անգամ նա մեզ չի հավատում ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0317,Այս անգամ նա մեզ չի հավատում եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0318,Այս անգամ նա մեզ չի հավատում մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0319,Այս անգամ դա վտանգավոր է և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0320,Այս անգամ դա վտանգավոր է առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0321,Այս անգամ դա վտանգավոր է մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0322,Այս անգամ դա վտանգավոր է ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0323,Այս անգամ դա վտանգավոր է եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0324,Այս անգամ դա վտանգավոր է մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0325,Այս անգամ այս որոշումը կարևոր է և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0326,Այս անգամ այս որոշումը կարևոր է առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0327,Այս անգամ այս որոշումը կարևոր է մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0328,Այս անգամ այս որոշումը կարևոր է ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0329,Այս անգամ այս որոշումը կարևոր է եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0330,Այս անգամ այս որոշումը կարևոր է մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0331,Այս անգամ դու միայն քեզ չես վնասում և դա պետք է ընդունել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0332,Այս անգամ դու միայն քեզ չես վնասում առանց ավելորդ խոսքերի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0333,Այս անգամ դու միայն քեզ չես վնասում մինչ դեռ ուշ չէ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0334,Այս անգամ դու միայն քեզ չես վնասում ինչքան էլ դժվար լինի։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0335,Այս անգամ դու միայն քեզ չես վնասում եթե ուզում ենք փրկվել։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0336,Այս անգամ դու միայն քեզ չես վնասում մինչ նա կհասնի այստեղ։,serious,"զուսպ, լուրջ",armenian_natural_phrase_pack_1000_v3.csv
+n0337,Դու ինձ խաբեցիր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0338,Մի խոսիր ինձ հետ այդպես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0339,Ես այլևս չեմ հավատում քեզ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0340,Դու այստեղ չպետք է լինեիր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0341,Հերիք է ինձ ստես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0342,Դու հասկանո՞ւմ ես՝ ինչ ես արել։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0343,Այստեղից դուրս գնա։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0344,Մի մոտեցիր ինձ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0345,Ես քեզ զգուշացրել էի։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0346,Դա վերջին անգամն էր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0347,Դու ամեն ինչ փչացրիր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0348,Ես չեմ ներելու սա։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0349,Մի փորձիր արդարանալ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0350,Դու իրավունք չունեիր դա անել։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0351,Սա քո մեղքն է։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0352,Հիմա ինձ լսիր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0353,Ես չեմ պատրաստվում լռել։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0355,Քեզ քանի՞ անգամ պետք է ասեմ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0356,Ես հոգնել եմ քո խոստումներից։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0357,Դու ինձ ընտրություն չթողեցիր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0358,"Մի ձևացրու, թե չես հասկանում։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0360,Ես սա արդեն լսել եմ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0361,Մի սկսիր նորից։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0362,Դու ինձ հիմարի տեղ ես դնում։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0363,"Ես քեզ վստահեցի, իսկ դու դա օգտագործեցիր։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0364,Դու անցար բոլոր սահմանները։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0365,Քո պատճառով ամեն ինչ քանդվեց։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0366,Ես չեմ ուզում քեզ տեսնել։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0367,Հերիք է ինձ մեղադրել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0368,Հերիք է ինձ մեղադրել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0369,Հերիք է ինձ մեղադրել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0370,Հերիք է ինձ մեղադրել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0371,Հերիք է ինձ մեղադրել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0372,Հերիք է ինձ լռեցնել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0373,Հերիք է ինձ լռեցնել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0374,Հերիք է ինձ լռեցնել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0375,Հերիք է ինձ լռեցնել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0376,Հերիք է ինձ լռեցնել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0377,Հերիք է դա սովորական բան ներկայացնել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0378,Հերիք է դա սովորական բան ներկայացնել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0379,Հերիք է դա սովորական բան ներկայացնել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0380,Հերիք է դա սովորական բան ներկայացնել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0381,Հերիք է դա սովորական բան ներկայացնել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0382,Հերիք է փախչել պատասխանատվությունից հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0383,Հերիք է փախչել պատասխանատվությունից դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0384,Հերիք է փախչել պատասխանատվությունից այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0385,Հերիք է փախչել պատասխանատվությունից որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0386,Հերիք է փախչել պատասխանատվությունից այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0387,Հերիք է ամեն ինչ իմ վրա գցել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0388,Հերիք է ամեն ինչ իմ վրա գցել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0389,Հերիք է ամեն ինչ իմ վրա գցել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0390,Հերիք է ամեն ինչ իմ վրա գցել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0391,Հերիք է ամեն ինչ իմ վրա գցել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0392,"Հերիք է ձևացնել, թե ոչինչ չի եղել հասկացա՞ր։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0393,"Հերիք է ձևացնել, թե ոչինչ չի եղել դա չի աշխատելու։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0394,"Հերիք է ձևացնել, թե ոչինչ չի եղել այս անգամ չէ։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0395,"Հերիք է ձևացնել, թե ոչինչ չի եղել որքան էլ փորձես։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0396,"Հերիք է ձևացնել, թե ոչինչ չի եղել այլևս երբեք։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0397,Հերիք է ինձ հետ խաղալ հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0398,Հերիք է ինձ հետ խաղալ դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0399,Հերիք է ինձ հետ խաղալ այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0400,Հերիք է ինձ հետ խաղալ որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0401,Հերիք է ինձ հետ խաղալ այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0402,Հերիք է նրան խաբել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0403,Հերիք է նրան խաբել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0404,Հերիք է նրան խաբել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0405,Հերիք է նրան խաբել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0406,Հերիք է նրան խաբել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0407,Մի փորձիր ինձ մեղադրել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0408,Մի փորձիր ինձ մեղադրել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0409,Մի փորձիր ինձ մեղադրել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0410,Մի փորձիր ինձ մեղադրել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0411,Մի փորձիր ինձ մեղադրել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0412,Մի փորձիր ինձ լռեցնել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0413,Մի փորձիր ինձ լռեցնել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0414,Մի փորձիր ինձ լռեցնել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0415,Մի փորձիր ինձ լռեցնել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0416,Մի փորձիր ինձ լռեցնել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0417,Մի փորձիր դա սովորական բան ներկայացնել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0418,Մի փորձիր դա սովորական բան ներկայացնել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0419,Մի փորձիր դա սովորական բան ներկայացնել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0420,Մի փորձիր դա սովորական բան ներկայացնել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0421,Մի փորձիր դա սովորական բան ներկայացնել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0422,Մի փորձիր փախչել պատասխանատվությունից հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0423,Մի փորձիր փախչել պատասխանատվությունից դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0424,Մի փորձիր փախչել պատասխանատվությունից այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0425,Մի փորձիր փախչել պատասխանատվությունից որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0426,Մի փորձիր փախչել պատասխանատվությունից այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0427,Մի փորձիր ամեն ինչ իմ վրա գցել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0428,Մի փորձիր ամեն ինչ իմ վրա գցել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0429,Մի փորձիր ամեն ինչ իմ վրա գցել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0430,Մի փորձիր ամեն ինչ իմ վրա գցել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0431,Մի փորձիր ամեն ինչ իմ վրա գցել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0432,"Մի փորձիր ձևացնել, թե ոչինչ չի եղել հասկացա՞ր։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0433,"Մի փորձիր ձևացնել, թե ոչինչ չի եղել դա չի աշխատելու։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0434,"Մի փորձիր ձևացնել, թե ոչինչ չի եղել այս անգամ չէ։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0435,"Մի փորձիր ձևացնել, թե ոչինչ չի եղել որքան էլ փորձես։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0436,"Մի փորձիր ձևացնել, թե ոչինչ չի եղել այլևս երբեք։",angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0437,Մի փորձիր ինձ հետ խաղալ հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0438,Մի փորձիր ինձ հետ խաղալ դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0439,Մի փորձիր ինձ հետ խաղալ այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0440,Մի փորձիր ինձ հետ խաղալ որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0441,Մի փորձիր ինձ հետ խաղալ այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0442,Մի փորձիր նրան խաբել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0443,Մի փորձիր նրան խաբել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0444,Մի փորձիր նրան խաբել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0445,Մի փորձիր նրան խաբել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0446,Մի փորձիր նրան խաբել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0447,Դու չես կարող ինձ մեղադրել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0448,Դու չես կարող ինձ մեղադրել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0449,Դու չես կարող ինձ մեղադրել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0450,Դու չես կարող ինձ մեղադրել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0451,Դու չես կարող ինձ մեղադրել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0452,Դու չես կարող ինձ լռեցնել հասկացա՞ր։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0453,Դու չես կարող ինձ լռեցնել դա չի աշխատելու։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0454,Դու չես կարող ինձ լռեցնել այս անգամ չէ։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0455,Դու չես կարող ինձ լռեցնել որքան էլ փորձես։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0456,Դու չես կարող ինձ լռեցնել այլևս երբեք։,angry,"կտրուկ, բայց առանց գոռալու",armenian_natural_phrase_pack_1000_v3.csv
+n0458,Ամեն ինչ փոխվել է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0459,Ես կարոտում եմ նրան։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0460,Ինձ շատ ցավեցրեց դա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0461,Գուցե արդեն ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0463,Նա այլևս չի վերադառնալու։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0464,"Ես ուզում էի, որ ամեն ինչ ուրիշ լիներ։",sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0465,Դու ինձ մենակ թողեցիր։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0466,Ես դեռ հիշում եմ այդ օրը։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0467,Այս տունը առանց նրա դատարկ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0468,Ես չկարողացա նրան փրկել։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0469,Դա իմ ամենամեծ սխալն էր։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0470,Ես չեմ ուզում հրաժեշտ տալ։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0471,Երբեմն լռությունն ավելի ծանր է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0472,Ես ինձ կորցրել եմ։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0473,Մեր պատմությունը այստեղ ավարտվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0474,Ես քեզ երբեք չեմ մոռանա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0475,Ինձ ժամանակ է պետք։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0476,Սիրտս չի ընդունում դա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0478,Ես ուղղակի ցավում եմ։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0479,Դու ինձ ցավեցրեցիր։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0480,Ես այլևս ուժ չունեմ։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0482,Ես չեմ կարող դա նորից ապրել։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0483,Դա ինձ ներսից կոտրեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0487,Ես միայն ուզում էի քեզ պահել կողքիս բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0488,Ես միայն ուզում էի քեզ պահել կողքիս և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0489,Ես միայն ուզում էի քեզ պահել կողքիս մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0490,Ես միայն ուզում էի քեզ պահել կողքիս ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0491,Ես միայն ուզում էի քեզ պահել կողքիս բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0492,Ես միայն ուզում էի ամեն ինչ փրկել բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0493,Ես միայն ուզում էի ամեն ինչ փրկել և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0494,Ես միայն ուզում էի ամեն ինչ փրկել մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0495,Ես միայն ուզում էի ամեն ինչ փրկել ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0496,Ես միայն ուզում էի ամեն ինչ փրկել բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0497,Ես միայն ուզում էի մի վերջին անգամ խոսել բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0498,Ես միայն ուզում էի մի վերջին անգամ խոսել և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0499,Ես միայն ուզում էի մի վերջին անգամ խոսել մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0500,Ես միայն ուզում էի մի վերջին անգամ խոսել ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0501,Ես միայն ուզում էի մի վերջին անգամ խոսել բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0502,Ես միայն ուզում էի քեզ հավատալ բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0503,Ես միայն ուզում էի քեզ հավատալ և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0504,Ես միայն ուզում էի քեզ հավատալ մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0505,Ես միայն ուզում էի քեզ հավատալ ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0506,Ես միայն ուզում էի քեզ հավատալ բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0507,Ես միայն ուզում էի այդ օրը փոխել բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0508,Ես միայն ուզում էի այդ օրը փոխել և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0509,Ես միայն ուզում էի այդ օրը փոխել մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0510,Ես միայն ուզում էի այդ օրը փոխել ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0511,Ես միայն ուզում էի այդ օրը փոխել բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0512,Ես միայն ուզում էի նրան ասել ճշմարտությունը բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0513,Ես միայն ուզում էի նրան ասել ճշմարտությունը և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0514,Ես միայն ուզում էի նրան ասել ճշմարտությունը մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0515,Ես միայն ուզում էի նրան ասել ճշմարտությունը ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0516,Ես միայն ուզում էի նրան ասել ճշմարտությունը բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0517,Ես միայն ուզում էի տուն վերադառնալ բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0518,Ես միայն ուզում էի տուն վերադառնալ և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0519,Ես միայն ուզում էի տուն վերադառնալ մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0520,Ես միայն ուզում էի տուն վերադառնալ ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0521,Ես միայն ուզում էի տուն վերադառնալ բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0522,Ես միայն ուզում էի քեզ չկորցնել բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0523,Ես միայն ուզում էի քեզ չկորցնել և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0524,Ես միայն ուզում էի քեզ չկորցնել մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0525,Ես միայն ուզում էի քեզ չկորցնել ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0526,Ես միայն ուզում էի քեզ չկորցնել բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0527,Ինձ թվում էր քեզ պահել կողքիս բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0528,Ինձ թվում էր քեզ պահել կողքիս և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0529,Ինձ թվում էր քեզ պահել կողքիս մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0530,Ինձ թվում էր քեզ պահել կողքիս ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0531,Ինձ թվում էր քեզ պահել կողքիս բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0532,Ինձ թվում էր ամեն ինչ փրկել բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0533,Ինձ թվում էր ամեն ինչ փրկել և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0534,Ինձ թվում էր ամեն ինչ փրկել մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0535,Ինձ թվում էր ամեն ինչ փրկել ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0536,Ինձ թվում էր ամեն ինչ փրկել բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0537,Ինձ թվում էր մի վերջին անգամ խոսել բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0538,Ինձ թվում էր մի վերջին անգամ խոսել և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0539,Ինձ թվում էր մի վերջին անգամ խոսել մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0540,Ինձ թվում էր մի վերջին անգամ խոսել ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0541,Ինձ թվում էր մի վերջին անգամ խոսել բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0542,Ինձ թվում էր քեզ հավատալ բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0543,Ինձ թվում էր քեզ հավատալ և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0544,Ինձ թվում էր քեզ հավատալ մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0545,Ինձ թվում էր քեզ հավատալ ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0546,Ինձ թվում էր քեզ հավատալ բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0547,Ինձ թվում էր այդ օրը փոխել բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0548,Ինձ թվում էր այդ օրը փոխել և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0549,Ինձ թվում էր այդ օրը փոխել մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0550,Ինձ թվում էր այդ օրը փոխել ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0551,Ինձ թվում էր այդ օրը փոխել բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0552,Ինձ թվում էր նրան ասել ճշմարտությունը բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0553,Ինձ թվում էր նրան ասել ճշմարտությունը և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0554,Ինձ թվում էր նրան ասել ճշմարտությունը մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0555,Ինձ թվում էր նրան ասել ճշմարտությունը ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0556,Ինձ թվում էր նրան ասել ճշմարտությունը բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0557,Ինձ թվում էր տուն վերադառնալ բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0558,Ինձ թվում էր տուն վերադառնալ և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0559,Ինձ թվում էր տուն վերադառնալ մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0560,Ինձ թվում էր տուն վերադառնալ ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0561,Ինձ թվում էր տուն վերադառնալ բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0562,Ինձ թվում էր քեզ չկորցնել բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0563,Ինձ թվում էր քեզ չկորցնել և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0564,Ինձ թվում էր քեզ չկորցնել մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0565,Ինձ թվում էր քեզ չկորցնել ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0566,Ինձ թվում էր քեզ չկորցնել բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0567,Երբ դու գնացիր քեզ պահել կողքիս բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0568,Երբ դու գնացիր քեզ պահել կողքիս և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0569,Երբ դու գնացիր քեզ պահել կողքիս մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0570,Երբ դու գնացիր քեզ պահել կողքիս ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0571,Երբ դու գնացիր քեզ պահել կողքիս բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0572,Երբ դու գնացիր ամեն ինչ փրկել բայց չկարողացա։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0573,Երբ դու գնացիր ամեն ինչ փրկել և հիմա ուշ է։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0574,Երբ դու գնացիր ամեն ինչ փրկել մինչև ամեն ինչ քանդվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0575,Երբ դու գնացիր ամեն ինչ փրկել ինչքան էլ ցավոտ լինի։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0576,Երբ դու գնացիր ամեն ինչ փրկել բայց ոչինչ չփոխվեց։,sad,"մեղմ, ծանր",armenian_natural_phrase_pack_1000_v3.csv
+n0577,Այստեղ ինչ-որ մեկը կա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0578,Մի մոտեցիր։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0580,Մենք պետք է հիմա հեռանանք։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0581,Դու լսեցի՞ր այդ ձայնը։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0582,Լույսերը ինչո՞ւ անջատվեցին։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0583,Նա մեզ հետևում է։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0584,"Խնդրում եմ, դուռը կողպիր։",scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0585,Մի բացիր պատուհանը։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0586,Ես չեմ ուզում մնալ այստեղ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0587,Քայլերը մոտենում են։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0588,Հեռախոսը չի աշխատում։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0589,Նրանք արդեն գիտեն մեր տեղը։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0590,Մի ձայն հանիր։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0591,Թաքնվիր հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0592,"Ես զգում եմ, որ վտանգ կա։",scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0593,Նա դրսում է։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0594,Մի նայիր ետ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0595,Մենք ժամանակ չունենք։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0596,Սա վատ է ավարտվելու։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0598,Ես չեմ կարող շնչել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0600,Դուռը ինքն իրեն բացվեց։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0601,Ինչ-որ մեկը մեր անունն ասաց։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0602,Խնդրում եմ մի թող ինձ այստեղ հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0603,Խնդրում եմ մի թող ինձ այստեղ մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0604,Խնդրում եմ մի թող ինձ այստեղ որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0605,Խնդրում եմ մի թող ինձ այստեղ առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0606,Խնդրում եմ մի թող ինձ այստեղ եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0607,Խնդրում եմ դուռը մի բացիր հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0608,Խնդրում եմ դուռը մի բացիր մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0609,Խնդրում եմ դուռը մի բացիր որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0610,Խնդրում եմ դուռը մի բացիր առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0611,Խնդրում եմ դուռը մի բացիր եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0612,Խնդրում եմ լույսը մի վառիր հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0613,Խնդրում եմ լույսը մի վառիր մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0614,Խնդրում եմ լույսը մի վառիր որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0615,Խնդրում եմ լույսը մի վառիր առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0616,Խնդրում եմ լույսը մի վառիր եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0617,Խնդրում եմ նա կգտնի մեզ հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0618,Խնդրում եմ նա կգտնի մեզ մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0619,Խնդրում եմ նա կգտնի մեզ որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0620,Խնդրում եմ նա կգտնի մեզ առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0621,Խնդրում եմ նա կգտնի մեզ եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0622,Խնդրում եմ մենք չենք հասցնի հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0623,Խնդրում եմ մենք չենք հասցնի մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0624,Խնդրում եմ մենք չենք հասցնի որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0625,Խնդրում եմ մենք չենք հասցնի առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0626,Խնդրում եմ մենք չենք հասցնի եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0627,Խնդրում եմ ինչ-որ բան մոտենում է հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0628,Խնդրում եմ ինչ-որ բան մոտենում է մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0629,Խնդրում եմ ինչ-որ բան մոտենում է որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0630,Խնդրում եմ ինչ-որ բան մոտենում է առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0631,Խնդրում եմ ինչ-որ բան մոտենում է եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0632,Խնդրում եմ սա ծուղակ է հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0633,Խնդրում եմ սա ծուղակ է մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0634,Խնդրում եմ սա ծուղակ է որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0635,Խնդրում եմ սա ծուղակ է առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0636,Խնդրում եմ սա ծուղակ է եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0637,Խնդրում եմ նրանք այստեղ են հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0638,Խնդրում եմ նրանք այստեղ են մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0639,Խնդրում եմ նրանք այստեղ են որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0640,Խնդրում եմ նրանք այստեղ են առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0641,Խնդրում եմ նրանք այստեղ են եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0642,Լուռ մնա մի թող ինձ այստեղ հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0643,Լուռ մնա մի թող ինձ այստեղ մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0644,Լուռ մնա մի թող ինձ այստեղ որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0645,Լուռ մնա մի թող ինձ այստեղ առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0646,Լուռ մնա մի թող ինձ այստեղ եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0647,Լուռ մնա դուռը մի բացիր հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0648,Լուռ մնա դուռը մի բացիր մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0649,Լուռ մնա դուռը մի բացիր որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0650,Լուռ մնա դուռը մի բացիր առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0651,Լուռ մնա դուռը մի բացիր եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0652,Լուռ մնա լույսը մի վառիր հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0653,Լուռ մնա լույսը մի վառիր մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0654,Լուռ մնա լույսը մի վառիր որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0655,Լուռ մնա լույսը մի վառիր առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0656,Լուռ մնա լույսը մի վառիր եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0657,Լուռ մնա նա կգտնի մեզ հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0658,Լուռ մնա նա կգտնի մեզ մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0659,Լուռ մնա նա կգտնի մեզ որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0660,Լուռ մնա նա կգտնի մեզ առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0661,Լուռ մնա նա կգտնի մեզ եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0662,Լուռ մնա մենք չենք հասցնի հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0663,Լուռ մնա մենք չենք հասցնի մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0664,Լուռ մնա մենք չենք հասցնի որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0665,Լուռ մնա մենք չենք հասցնի առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0666,Լուռ մնա մենք չենք հասցնի եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0667,Լուռ մնա ինչ-որ բան մոտենում է հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0668,Լուռ մնա ինչ-որ բան մոտենում է մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0669,Լուռ մնա ինչ-որ բան մոտենում է որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0670,Լուռ մնա ինչ-որ բան մոտենում է առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0671,Լուռ մնա ինչ-որ բան մոտենում է եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0672,Լուռ մնա սա ծուղակ է հիմա։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0673,Լուռ մնա սա ծուղակ է մինչև ամեն ինչ պարզվի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0674,Լուռ մնա սա ծուղակ է որքան կարող ես հանգիստ։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0675,Լուռ մնա սա ծուղակ է առանց աղմուկի։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0676,Լուռ մնա սա ծուղակ է եթե ուզում ենք ապրել։,scared,"լարված, զգուշավոր",armenian_natural_phrase_pack_1000_v3.csv
+n0677,Ես շատ ուրախ եմ քեզ տեսնել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0678,Վերջապես ամեն ինչ ստացվեց։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0679,Դու դա կարողացար։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0680,Այս օրը երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0681,"Շնորհակալ եմ, որ կողքիս ես։",happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0682,"Ես գիտեի, որ քեզ կհաջողվի։",happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0683,Սա հրաշալի նորություն է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0684,Մենք հաղթեցինք։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0685,Ես քեզնով հպարտ եմ։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0686,Արի նշենք սա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0687,Դու իմ օրը լուսավորեցիր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0688,"Ամեն ինչ ավելի լավ է, քան սպասում էի։",happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0689,Ես վաղուց այսքան չէի ուրախացել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0690,Դա ամենագեղեցիկ նվերն է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0691,Մենք վերջապես միասին ենք։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0692,Ես ժպտում եմ քո պատճառով։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0693,Սա մեր նոր սկիզբն է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0694,Ես հավատում եմ մեզ։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0695,Դու ինձ ուժ ես տալիս։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0696,Այս պահը կատարյալ է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0697,Ես քեզ համար շատ ուրախ եմ։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0698,Դու արժանի էիր դրան։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0699,Ես հենց այս լուրին էի սպասում։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0700,Արի այսօր ոչ մի բանի մասին չմտածենք։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0701,Սա իսկական հրաշք է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0702,Այսօր ամեն ինչ լավ ավարտվեց և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0703,Այսօր ամեն ինչ լավ ավարտվեց ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0704,Այսօր ամեն ինչ լավ ավարտվեց ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0705,Այսօր ամեն ինչ լավ ավարտվեց ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0706,Այսօր ամեն ինչ լավ ավարտվեց հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0707,Այսօր մենք դա արեցինք և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0708,Այսօր մենք դա արեցինք ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0709,Այսօր մենք դա արեցինք ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0710,Այսօր մենք դա արեցինք ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0711,Այսօր մենք դա արեցինք հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0712,Այսօր դու վերադարձար և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0713,Այսօր դու վերադարձար ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0714,Այսօր դու վերադարձար ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0715,Այսօր դու վերադարձար ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0716,Այսօր դու վերադարձար հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0717,Այսօր մեր երազանքը կատարվեց և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0718,Այսօր մեր երազանքը կատարվեց ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0719,Այսօր մեր երազանքը կատարվեց ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0720,Այսօր մեր երազանքը կատարվեց ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0721,Այսօր մեր երազանքը կատարվեց հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0722,Այսօր ես քեզ գտա և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0723,Այսօր ես քեզ գտա ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0724,Այսօր ես քեզ գտա ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0725,Այսօր ես քեզ գտա ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0726,Այսօր ես քեզ գտա հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0727,Այսօր նա համաձայնվեց և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0728,Այսօր նա համաձայնվեց ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0729,Այսօր նա համաձայնվեց ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0730,Այսօր նա համաձայնվեց ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0731,Այսօր նա համաձայնվեց հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0732,Այսօր մենք միասին ենք և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0733,Այսօր մենք միասին ենք ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0734,Այսօր մենք միասին ենք ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0735,Այսօր մենք միասին ենք ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0736,Այսօր մենք միասին ենք հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0737,Այսօր դա իրականություն դարձավ և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0738,Այսօր դա իրականություն դարձավ ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0739,Այսօր դա իրականություն դարձավ ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0740,Այսօր դա իրականություն դարձավ ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0741,Այսօր դա իրականություն դարձավ հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0742,Վերջապես ամեն ինչ լավ ավարտվեց և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0743,Վերջապես ամեն ինչ լավ ավարտվեց ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0744,Վերջապես ամեն ինչ լավ ավարտվեց ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0745,Վերջապես ամեն ինչ լավ ավարտվեց ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0746,Վերջապես ամեն ինչ լավ ավարտվեց հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0747,Վերջապես մենք դա արեցինք և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0748,Վերջապես մենք դա արեցինք ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0749,Վերջապես մենք դա արեցինք ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0750,Վերջապես մենք դա արեցինք ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0751,Վերջապես մենք դա արեցինք հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0752,Վերջապես դու վերադարձար և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0753,Վերջապես դու վերադարձար ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0754,Վերջապես դու վերադարձար ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0755,Վերջապես դու վերադարձար ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0756,Վերջապես դու վերադարձար հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0757,Վերջապես մեր երազանքը կատարվեց և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0758,Վերջապես մեր երազանքը կատարվեց ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0759,Վերջապես մեր երազանքը կատարվեց ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0760,Վերջապես մեր երազանքը կատարվեց ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0761,Վերջապես մեր երազանքը կատարվեց հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0762,Վերջապես ես քեզ գտա և դա հրաշալի է։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0763,Վերջապես ես քեզ գտա ավելի լավ չէր կարող լինել։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0764,Վերջապես ես քեզ գտա ես դա երբեք չեմ մոռանա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0765,Վերջապես ես քեզ գտա ինչքան էլ անհավատալի թվա։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0766,Վերջապես ես քեզ գտա հենց այսօր։,happy,"ջերմ, ուրախ",armenian_natural_phrase_pack_1000_v3.csv
+n0774,Արի մի քիչ հանգստանանք։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0776,Դու կարող ես ինձ ասել։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0777,"Ոչինչ, մենք կուղղենք։",calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0778,Քեզ ժամանակ է պետք։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0779,Մի շտապիր պատասխանել։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0780,Ես քեզ չեմ դատում։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0781,Խորը շունչ քաշիր։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0782,Հիմա միայն ինձ լսիր։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0783,Ամեն ինչ հերթով կանենք։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0784,Ես այստեղից չեմ գնա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0785,Դու կարող ես լաց լինել։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0786,Ես քեզ հասկանում եմ։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0787,Հանգիստ մենք կգտնենք լուծումը մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0788,Հանգիստ մենք կգտնենք լուծումը երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0789,Հանգիստ մենք կգտնենք լուծումը առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0790,Հանգիստ մենք կգտնենք լուծումը այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0791,Հանգիստ մենք կգտնենք լուծումը մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0792,Հանգիստ ոչինչ մի ասա հիմա մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0793,Հանգիստ ոչինչ մի ասա հիմա երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0794,Հանգիստ ոչինչ մի ասա հիմա առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0795,Հանգիստ ոչինչ մի ասա հիմա այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0796,Հանգիստ ոչինչ մի ասա հիմա մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0797,Հանգիստ պետք չէ շտապել մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0798,Հանգիստ պետք չէ շտապել երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0799,Հանգիստ պետք չէ շտապել առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0800,Հանգիստ պետք չէ շտապել այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0801,Հանգիստ պետք չէ շտապել մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0802,Հանգիստ ես քեզ կօգնեմ մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0803,Հանգիստ ես քեզ կօգնեմ երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0804,Հանգիստ ես քեզ կօգնեմ առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0805,Հանգիստ ես քեզ կօգնեմ այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0806,Հանգիստ ես քեզ կօգնեմ մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0807,Հանգիստ դա դեռ վերջը չէ մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0808,Հանգիստ դա դեռ վերջը չէ երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0809,Հանգիստ դա դեռ վերջը չէ առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0810,Հանգիստ դա դեռ վերջը չէ այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0811,Հանգիստ դա դեռ վերջը չէ մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0812,Հանգիստ քեզ ոչինչ չի սպառնում մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0813,Հանգիստ քեզ ոչինչ չի սպառնում երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0814,Հանգիստ քեզ ոչինչ չի սպառնում առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0815,Հանգիստ քեզ ոչինչ չի սպառնում այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0816,Հանգիստ քեզ ոչինչ չի սպառնում մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0817,Հանգիստ ես քեզ լսում եմ մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0818,Հանգիստ ես քեզ լսում եմ երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0819,Հանգիստ ես քեզ լսում եմ առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0820,Հանգիստ ես քեզ լսում եմ այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0821,Հանգիստ ես քեզ լսում եմ մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0822,Հանգիստ մենք միասին ենք մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0823,Հանգիստ մենք միասին ենք երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0824,Հանգիստ մենք միասին ենք առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0825,Հանգիստ մենք միասին ենք այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0826,Հանգիստ մենք միասին ենք մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0827,Լավ մենք կգտնենք լուծումը մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0828,Լավ մենք կգտնենք լուծումը երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0829,Լավ մենք կգտնենք լուծումը առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0830,Լավ մենք կգտնենք լուծումը այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0831,Լավ մենք կգտնենք լուծումը մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0832,Լավ ոչինչ մի ասա հիմա մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0833,Լավ ոչինչ մի ասա հիմա երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0834,Լավ ոչինչ մի ասա հիմա առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0835,Լավ ոչինչ մի ասա հիմա այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0836,Լավ ոչինչ մի ասա հիմա մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0837,Լավ պետք չէ շտապել մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0838,Լավ պետք չէ շտապել երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0839,Լավ պետք չէ շտապել առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0840,Լավ պետք չէ շտապել այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0841,Լավ պետք չէ շտապել մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0842,Լավ ես քեզ կօգնեմ մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0843,Լավ ես քեզ կօգնեմ երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0844,Լավ ես քեզ կօգնեմ առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0845,Լավ ես քեզ կօգնեմ այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0846,Լավ ես քեզ կօգնեմ մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0847,Լավ դա դեռ վերջը չէ մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0848,Լավ դա դեռ վերջը չէ երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0849,Լավ դա դեռ վերջը չէ առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0850,Լավ դա դեռ վերջը չէ այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0851,Լավ դա դեռ վերջը չէ մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0852,Լավ քեզ ոչինչ չի սպառնում մեկ քայլով։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0853,Լավ քեզ ոչինչ չի սպառնում երբ պատրաստ լինես։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0854,Լավ քեզ ոչինչ չի սպառնում առանց վախենալու։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0855,Լավ քեզ ոչինչ չի սպառնում այստեղ և հիմա։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0856,Լավ քեզ ոչինչ չի սպառնում մինչև ամեն ինչ անցնի։,calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0858,Ժամանակ չունենք բացատրելու։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0859,Դուռը փակիր հիմա։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0861,Արի արագ շարժվենք։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0862,Նա ուր որ է կհասնի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0863,Մենք պետք է գնանք հենց հիմա։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0864,"Մի կանգնիր, շարունակիր քայլել։",urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0865,Հեռախոսդ անջատիր։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0866,Մեքենան պատրաստ է։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0867,Հիմա որոշիր։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0868,Մենք միայն մեկ հնարավորություն ունենք։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0869,"Եթե մնանք, վերջացած ենք։",urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0870,"Արագ, այս կողմ։",urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0871,"Մի հարցրու, ուղղակի արի։",urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0872,Արագ շարժվիր առանց հարցերի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0873,Արագ շարժվիր մինչև ուշ լինի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0874,Արագ արի այստեղ առանց հարցերի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0875,Արագ արի այստեղ մինչև ուշ լինի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0876,Արագ փակիր դուռը առանց հարցերի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0877,Արագ փակիր դուռը մինչև ուշ լինի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0878,Հիմա շարժվիր առանց հարցերի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0879,Հիմա շարժվիր մինչև ուշ լինի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0880,Հիմա արի այստեղ առանց հարցերի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0881,Հիմա արի այստեղ մինչև ուշ լինի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0882,Հիմա փակիր դուռը առանց հարցերի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0883,Հիմա փակիր դուռը մինչև ուշ լինի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0884,Մի կանգնիր շարժվիր առանց հարցերի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0885,Մի կանգնիր շարժվիր մինչև ուշ լինի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0886,Մի կանգնիր արի այստեղ առանց հարցերի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0887,Մի կանգնիր արի այստեղ մինչև ուշ լինի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0888,Մի կանգնիր փակիր դուռը առանց հարցերի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0889,Մի կանգնիր փակիր դուռը մինչև ուշ լինի։,urgent,"արագ, լարված",armenian_natural_phrase_pack_1000_v3.csv
+n0892,Նա հենց մեր հետևում է։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0893,Դուռը կամաց բացիր։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0894,Ես ինչ-որ ձայն լսեցի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0895,Մի շարժվիր։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0896,Սպասիր մինչև նա անցնի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0897,Նա չպետք է իմանա։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0898,Խոսիր ավելի ցածր։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0899,Կամաց մոտեցիր որ նա չլսի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0900,Կամաց մոտեցիր առանց աղմուկի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0901,Կամաց սպասիր որ նա չլսի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0902,Կամաց սպասիր առանց աղմուկի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0903,Կամաց դուռը բացիր որ նա չլսի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0904,Կամաց դուռը բացիր առանց աղմուկի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0905,Լուռ մոտեցիր որ նա չլսի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0906,Լուռ մոտեցիր առանց աղմուկի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0907,Լուռ սպասիր որ նա չլսի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0908,Լուռ սպասիր առանց աղմուկի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0909,Լուռ դուռը բացիր որ նա չլսի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0910,Լուռ դուռը բացիր առանց աղմուկի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0911,Ցածր խոսիր մոտեցիր որ նա չլսի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0912,Ցածր խոսիր մոտեցիր առանց աղմուկի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0913,Ցածր խոսիր սպասիր որ նա չլսի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0914,Ցածր խոսիր սպասիր առանց աղմուկի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0915,Ցածր խոսիր դուռը բացիր որ նա չլսի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0916,Ցածր խոսիր դուռը բացիր առանց աղմուկի։,whisper,շշուկով,armenian_natural_phrase_pack_1000_v3.csv
+n0917,"Շատ լավ, հանճարեղ որոշում էր։",sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0918,"Իհարկե, ամեն ինչ հենց այդպես էլ պետք է լիներ։",sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0919,"Դե հա, որովհետև դա միշտ աշխատում է։",sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0921,"Հիանալի է, հիմա էլ սա էր պակաս։",sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0922,"Վայ, ինչ անսպասելի էր։",sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0923,Իսկապես փայլուն ծրագիր է։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0924,"Դե իհարկե, ո՞վ կմտածեր։",sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0925,Շնորհակալություն այս հրաշալի խառնաշփոթի համար։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0926,Դու քեզ գերազանցեցիր։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0927,Դե լավ շատ խելացի էր ինչպես միշտ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0928,Դե լավ շատ խելացի էր շնորհավորում եմ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0929,Դե լավ կատարյալ ստացվեց ինչպես միշտ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0930,Դե լավ կատարյալ ստացվեց շնորհավորում եմ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0931,Դե լավ դա էլ էր պետք ինչպես միշտ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0932,Դե լավ դա էլ էր պետք շնորհավորում եմ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0933,Իհարկե շատ խելացի էր ինչպես միշտ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0934,Իհարկե շատ խելացի էր շնորհավորում եմ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0935,Իհարկե կատարյալ ստացվեց ինչպես միշտ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0936,Իհարկե կատարյալ ստացվեց շնորհավորում եմ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0937,Իհարկե դա էլ էր պետք ինչպես միշտ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0938,Իհարկե դա էլ էր պետք շնորհավորում եմ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0939,Հիանալի շատ խելացի էր ինչպես միշտ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0940,Հիանալի շատ խելացի էր շնորհավորում եմ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0941,Հիանալի կատարյալ ստացվեց ինչպես միշտ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0942,Հիանալի կատարյալ ստացվեց շնորհավորում եմ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0943,Հիանալի դա էլ էր պետք ինչպես միշտ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0944,Հիանալի դա էլ էր պետք շնորհավորում եմ։,sarcastic,թեթև հեգնական,armenian_natural_phrase_pack_1000_v3.csv
+n0949,Դու դա իրո՞ք արեցիր։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0950,Սա որտեղի՞ց հայտնվեց։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0951,Նա այստեղ ի՞նչ է անում։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0952,Ինչպե՞ս իմացար։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0953,"Սպասիր, դու նրան ճանաչո՞ւմ ես։",surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0954,Դա հենց նոր եղա՞վ։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0955,Սպասիր դու դա գիտեիր հենց հիմա։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0956,Սպասիր դու դա գիտեիր ամբողջ ժամանակ։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0957,Սպասիր նա այստեղ է հենց հիմա։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0958,Սպասիր նա այստեղ է ամբողջ ժամանակ։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0959,Սպասիր սա իրական է հենց հիմա։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0960,Սպասիր սա իրական է ամբողջ ժամանակ։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0961,Մի րոպե դու դա գիտեիր հենց հիմա։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0962,Մի րոպե դու դա գիտեիր ամբողջ ժամանակ։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0963,Մի րոպե նա այստեղ է հենց հիմա։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0964,Մի րոպե նա այստեղ է ամբողջ ժամանակ։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0965,Մի րոպե սա իրական է հենց հիմա։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0966,Մի րոպե սա իրական է ամբողջ ժամանակ։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0967,Ինչպես թե դու դա գիտեիր հենց հիմա։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0968,Ինչպես թե դու դա գիտեիր ամբողջ ժամանակ։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0969,Ինչպես թե նա այստեղ է հենց հիմա։,surprised,զարմացած,armenian_natural_phrase_pack_1000_v3.csv
+n0975,Դու ինձ պետք ես։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0976,Ես չեմ ուզում քեզ կորցնել։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0977,Դու ինձ համար տուն ես դարձել։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0978,Ես քեզ հետ ինձ հանգիստ եմ զգում։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0979,Քո կողքին ամեն ինչ ուրիշ է։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0980,Ես պարզապես ուզում եմ շնորհակալություն ասել այսօր։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0981,Ես պարզապես ուզում եմ շնորհակալություն ասել առանց պատճառի։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0982,Ես պարզապես ինձ լավ եմ զգում այսօր։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0983,Ես պարզապես ինձ լավ եմ զգում առանց պատճառի։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0984,Ես պարզապես ամեն ինչ խաղաղ է այսօր։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0985,Ես պարզապես ամեն ինչ խաղաղ է առանց պատճառի։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0986,Գիտես ուզում եմ շնորհակալություն ասել այսօր։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0987,Գիտես ուզում եմ շնորհակալություն ասել առանց պատճառի։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0988,Գիտես ինձ լավ եմ զգում այսօր։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0989,Գիտես ինձ լավ եմ զգում առանց պատճառի։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0990,Գիտես ամեն ինչ խաղաղ է այսօր։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0991,Գիտես ամեն ինչ խաղաղ է առանց պատճառի։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0992,Քո կողքին ուզում եմ շնորհակալություն ասել այսօր։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0993,Քո կողքին ուզում եմ շնորհակալություն ասել առանց պատճառի։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0994,Քո կողքին ինձ լավ եմ զգում այսօր։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0995,Քո կողքին ինձ լավ եմ զգում առանց պատճառի։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0996,Քո կողքին ամեն ինչ խաղաղ է այսօր։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0997,Քո կողքին ամեն ինչ խաղաղ է առանց պատճառի։,warm,"ջերմ, անկեղծ",armenian_natural_phrase_pack_1000_v3.csv
+n0998,"Մի անհանգստացիր, ես կհասցնեմ։",calm,հանգստացնող,armenian_natural_phrase_pack_1000_v3.csv
+n0999,Դու ինձ կարող ես վստահել։,calm,"հանգիստ, վստահ",armenian_natural_phrase_pack_1000_v3.csv
+n1000,"Ես խոստանում եմ, ամեն ինչ կանեմ։",serious,վճռական,armenian_natural_phrase_pack_1000_v3.csv
+n0095,Գուցե։ Բայց դա միակ ճանապարհն է։,serious,հանգիստ վճռական,armenian_natural_phrase_pack_v2.csv
+s0001,Ես այսօր շուտ եմ եկել առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0002,Ես այսօր շուտ եմ եկել մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0003,Ես այսօր շուտ եմ եկել երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0004,Ես այսօր շուտ եմ եկել քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0005,Ես այսօր շուտ եմ եկել շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0006,Ես այսօր շուտ եմ եկել մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0007,Ես այսօր շուտ եմ եկել առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0008,Ես այսօր շուտ եմ եկել աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0009,Ես այսօր շուտ եմ եկել բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0010,Ես այսօր շուտ եմ եկել առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0011,Ես հիմա տուն եմ գնում առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0012,Ես հիմա տուն եմ գնում մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0013,Ես հիմա տուն եմ գնում երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0014,Ես հիմա տուն եմ գնում քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0015,Ես հիմա տուն եմ գնում շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0016,Ես հիմա տուն եմ գնում մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0017,Ես հիմա տուն եմ գնում առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0018,Ես հիմա տուն եմ գնում աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0019,Ես հիմա տուն եմ գնում բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0020,Ես հիմա տուն եմ գնում առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0021,Ես կրկին զանգեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0022,Ես կրկին զանգեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0023,Ես կրկին զանգեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0024,Ես կրկին զանգեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0025,Ես կրկին զանգեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0026,Ես կրկին զանգեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0027,Ես կրկին զանգեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0028,Ես կրկին զանգեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0029,Ես կրկին զանգեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0030,Ես կրկին զանգեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0031,Ես դուռը փակեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0032,Ես դուռը փակեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0033,Ես դուռը փակեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0034,Ես դուռը փակեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0035,Ես դուռը փակեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0036,Ես դուռը փակեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0037,Ես դուռը փակեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0038,Ես դուռը փակեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0039,Ես դուռը փակեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0040,Ես դուռը փակեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0041,Ես պատուհանը բացեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0042,Ես պատուհանը բացեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0043,Ես պատուհանը բացեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0044,Ես պատուհանը բացեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0045,Ես պատուհանը բացեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0046,Ես պատուհանը բացեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0047,Ես պատուհանը բացեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0048,Ես պատուհանը բացեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0049,Ես պատուհանը բացեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0050,Ես պատուհանը բացեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0051,Ես նամակը կարդացի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0052,Ես նամակը կարդացի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0053,Ես նամակը կարդացի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0054,Ես նամակը կարդացի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0055,Ես նամակը կարդացի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0056,Ես նամակը կարդացի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0057,Ես նամակը կարդացի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0058,Ես նամակը կարդացի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0059,Ես նամակը կարդացի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0060,Ես նամակը կարդացի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0061,Ես հարցին պատասխանեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0062,Ես հարցին պատասխանեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0063,Ես հարցին պատասխանեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0064,Ես հարցին պատասխանեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0065,Ես հարցին պատասխանեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0066,Ես հարցին պատասխանեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0067,Ես հարցին պատասխանեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0068,Ես հարցին պատասխանեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0069,Ես հարցին պատասխանեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0070,Ես հարցին պատասխանեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0071,Ես լուռ նստեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0072,Ես լուռ նստեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0073,Ես լուռ նստեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0074,Ես լուռ նստեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0075,Ես լուռ նստեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0076,Ես լուռ նստեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0077,Ես լուռ նստեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0078,Ես լուռ նստեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0079,Ես լուռ նստեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0080,Ես լուռ նստեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0081,Ես քեզ սպասեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0082,Ես քեզ սպասեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0083,Ես քեզ սպասեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0084,Ես քեզ սպասեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0085,Ես քեզ սպասեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0086,Ես քեզ սպասեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0087,Ես քեզ սպասեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0088,Ես քեզ սպասեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0089,Ես քեզ սպասեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0090,Ես քեզ սպասեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0091,Ես ճանապարհը ցույց տվեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0092,Ես ճանապարհը ցույց տվեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0093,Ես ճանապարհը ցույց տվեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0094,Ես ճանապարհը ցույց տվեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0095,Ես ճանապարհը ցույց տվեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0096,Ես ճանապարհը ցույց տվեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0097,Ես ճանապարհը ցույց տվեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0098,Ես ճանապարհը ցույց տվեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0099,Ես ճանապարհը ցույց տվեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0100,Ես ճանապարհը ցույց տվեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0101,Ես գիրքը վերցրեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0102,Ես գիրքը վերցրեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0103,Ես գիրքը վերցրեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0104,Ես գիրքը վերցրեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0105,Ես գիրքը վերցրեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0106,Ես գիրքը վերցրեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0107,Ես գիրքը վերցրեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0108,Ես գիրքը վերցրեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0109,Ես գիրքը վերցրեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0110,Ես գիրքը վերցրեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0111,Ես սուրճ պատրաստեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0112,Ես սուրճ պատրաստեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0113,Ես սուրճ պատրաստեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0114,Ես սուրճ պատրաստեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0115,Ես սուրճ պատրաստեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0116,Ես սուրճ պատրաստեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0117,Ես սուրճ պատրաստեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0118,Ես սուրճ պատրաստեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0119,Ես սուրճ պատրաստեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0120,Ես սուրճ պատրաստեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0121,Ես հեռախոսը գտա առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0122,Ես հեռախոսը գտա մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0123,Ես հեռախոսը գտա երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0124,Ես հեռախոսը գտա քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0125,Ես հեռախոսը գտա շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0126,Ես հեռախոսը գտա մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0127,Ես հեռախոսը գտա առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0128,Ես հեռախոսը գտա աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0129,Ես հեռախոսը գտա բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0130,Ես հեռախոսը գտա առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0131,Ես խոստումը պահեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0132,Ես խոստումը պահեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0133,Ես խոստումը պահեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0134,Ես խոստումը պահեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0135,Ես խոստումը պահեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0136,Ես խոստումը պահեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0137,Ես խոստումը պահեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0138,Ես խոստումը պահեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0139,Ես խոստումը պահեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0140,Ես խոստումը պահեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0141,Ես գործը ավարտեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0142,Ես գործը ավարտեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0143,Ես գործը ավարտեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0144,Ես գործը ավարտեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0145,Ես գործը ավարտեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0146,Ես գործը ավարտեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0147,Ես գործը ավարտեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0148,Ես գործը ավարտեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0149,Ես գործը ավարտեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0150,Ես գործը ավարտեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0151,Ես որոշումը փոխեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0152,Ես որոշումը փոխեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0153,Ես որոշումը փոխեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0154,Ես որոշումը փոխեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0155,Ես որոշումը փոխեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0156,Ես որոշումը փոխեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0157,Ես որոշումը փոխեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0158,Ես որոշումը փոխեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0159,Ես որոշումը փոխեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0160,Ես որոշումը փոխեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0161,Ես քաղաքից վերադարձա առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0162,Ես քաղաքից վերադարձա մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0163,Ես քաղաքից վերադարձա երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0164,Ես քաղաքից վերադարձա քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0165,Ես քաղաքից վերադարձա շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0166,Ես քաղաքից վերադարձա մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0167,Ես քաղաքից վերադարձա առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0168,Ես քաղաքից վերադարձա աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0169,Ես քաղաքից վերադարձա բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0170,Ես քաղաքից վերադարձա առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0171,Ես լուրը հաստատեցի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0172,Ես լուրը հաստատեցի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0173,Ես լուրը հաստատեցի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0174,Ես լուրը հաստատեցի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0175,Ես լուրը հաստատեցի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0176,Ես լուրը հաստատեցի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0177,Ես լուրը հաստատեցի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0178,Ես լուրը հաստատեցի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0179,Ես լուրը հաստատեցի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0180,Ես լուրը հաստատեցի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0181,Ես ժամանակին հասա առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0182,Ես ժամանակին հասա մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0183,Ես ժամանակին հասա երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0184,Ես ժամանակին հասա քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0185,Ես ժամանակին հասա շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0186,Ես ժամանակին հասա մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0187,Ես ժամանակին հասա առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0188,Ես ժամանակին հասա աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0189,Ես ժամանակին հասա բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0190,Ես ժամանակին հասա առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0191,Ես մեքենան կանգնեցրի առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0192,Ես մեքենան կանգնեցրի մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0193,Ես մեքենան կանգնեցրի երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0194,Ես մեքենան կանգնեցրի քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0195,Ես մեքենան կանգնեցրի շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0196,Ես մեքենան կանգնեցրի մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0197,Ես մեքենան կանգնեցրի առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0198,Ես մեքենան կանգնեցրի աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0199,Ես մեքենան կանգնեցրի բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0200,Ես մեքենան կանգնեցրի առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0201,Դու այսօր շուտ ես եկել առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0202,Դու այսօր շուտ ես եկել մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0203,Դու այսօր շուտ ես եկել երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0204,Դու այսօր շուտ ես եկել քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0205,Դու այսօր շուտ ես եկել շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0206,Դու այսօր շուտ ես եկել մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0207,Դու այսօր շուտ ես եկել առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0208,Դու այսօր շուտ ես եկել աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0209,Դու այսօր շուտ ես եկել բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0210,Դու այսօր շուտ ես եկել առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0211,Դու հիմա տուն ես գնում առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0212,Դու հիմա տուն ես գնում մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0213,Դու հիմա տուն ես գնում երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0214,Դու հիմա տուն ես գնում քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0215,Դու հիմա տուն ես գնում շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0216,Դու հիմա տուն ես գնում մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0217,Դու հիմա տուն ես գնում առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0218,Դու հիմա տուն ես գնում աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0219,Դու հիմա տուն ես գնում բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0220,Դու հիմա տուն ես գնում առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0221,Դու կրկին զանգեցիր առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0222,Դու կրկին զանգեցիր մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0223,Դու կրկին զանգեցիր երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0224,Դու կրկին զանգեցիր քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0225,Դու կրկին զանգեցիր շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0226,Դու կրկին զանգեցիր մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0227,Դու կրկին զանգեցիր առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0228,Դու կրկին զանգեցիր աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0229,Դու կրկին զանգեցիր բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0230,Դու կրկին զանգեցիր առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0231,Դու դուռը փակեցիր առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0232,Դու դուռը փակեցիր մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0233,Դու դուռը փակեցիր երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0234,Դու դուռը փակեցիր քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0235,Դու դուռը փակեցիր շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0236,Դու դուռը փակեցիր մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0237,Դու դուռը փակեցիր առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0238,Դու դուռը փակեցիր աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0239,Դու դուռը փակեցիր բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0240,Դու դուռը փակեցիր առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0241,Դու նամակը կարդացիր առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0242,Դու նամակը կարդացիր մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0243,Դու նամակը կարդացիր երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0244,Դու նամակը կարդացիր քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0245,Դու նամակը կարդացիր շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0246,Դու նամակը կարդացիր մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0247,Դու նամակը կարդացիր առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0248,Դու նամակը կարդացիր աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0249,Դու նամակը կարդացիր բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0250,Դու նամակը կարդացիր առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0251,Դու հարցին պատասխանեցիր առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0252,Դու հարցին պատասխանեցիր մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0253,Դու հարցին պատասխանեցիր երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0254,Դու հարցին պատասխանեցիր քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0255,Դու հարցին պատասխանեցիր շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0256,Դու հարցին պատասխանեցիր մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0257,Դու հարցին պատասխանեցիր առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0258,Դու հարցին պատասխանեցիր աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0259,Դու հարցին պատասխանեցիր բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0260,Դու հարցին պատասխանեցիր առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0261,Դու ինձ սպասեցիր առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0262,Դու ինձ սպասեցիր մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0263,Դու ինձ սպասեցիր երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0264,Դու ինձ սպասեցիր քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0265,Դու ինձ սպասեցիր շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0266,Դու ինձ սպասեցիր մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0267,Դու ինձ սպասեցիր առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0268,Դու ինձ սպասեցիր աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0269,Դու ինձ սպասեցիր բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0270,Դու ինձ սպասեցիր առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0271,Դու գիրքը վերցրեցիր առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0272,Դու գիրքը վերցրեցիր մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0273,Դու գիրքը վերցրեցիր երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0274,Դու գիրքը վերցրեցիր քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0275,Դու գիրքը վերցրեցիր շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0276,Դու գիրքը վերցրեցիր մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0277,Դու գիրքը վերցրեցիր առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0278,Դու գիրքը վերցրեցիր աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0279,Դու գիրքը վերցրեցիր բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0280,Դու գիրքը վերցրեցիր առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0281,Դու խոստումը պահեցիր առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0282,Դու խոստումը պահեցիր մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0283,Դու խոստումը պահեցիր երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0284,Դու խոստումը պահեցիր քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0285,Դու խոստումը պահեցիր շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0286,Դու խոստումը պահեցիր մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0287,Դու խոստումը պահեցիր առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0288,Դու խոստումը պահեցիր աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0289,Դու խոստումը պահեցիր բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0290,Դու խոստումը պահեցիր առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0291,Դու ժամանակին հասար առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0292,Դու ժամանակին հասար մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0293,Դու ժամանակին հասար երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0294,Դու ժամանակին հասար քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0295,Դու ժամանակին հասար շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0296,Դու ժամանակին հասար մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0297,Դու ժամանակին հասար առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0298,Դու ժամանակին հասար աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0299,Դու ժամանակին հասար բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0300,Դու ժամանակին հասար առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0301,Նա այսօր շուտ եկավ առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0302,Նա այսօր շուտ եկավ մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0303,Նա այսօր շուտ եկավ երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0304,Նա այսօր շուտ եկավ քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0305,Նա այսօր շուտ եկավ շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0306,Նա այսօր շուտ եկավ մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0307,Նա այսօր շուտ եկավ առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0308,Նա այսօր շուտ եկավ աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0309,Նա այսօր շուտ եկավ բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0310,Նա այսօր շուտ եկավ առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0311,Նա հիմա տուն է գնում առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0312,Նա հիմա տուն է գնում մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0313,Նա հիմա տուն է գնում երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0314,Նա հիմա տուն է գնում քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0315,Նա հիմա տուն է գնում շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0316,Նա հիմա տուն է գնում մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0317,Նա հիմա տուն է գնում առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0318,Նա հիմա տուն է գնում աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0319,Նա հիմա տուն է գնում բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0320,Նա հիմա տուն է գնում առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0321,Նա կրկին զանգեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0322,Նա կրկին զանգեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0323,Նա կրկին զանգեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0324,Նա կրկին զանգեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0325,Նա կրկին զանգեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0326,Նա կրկին զանգեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0327,Նա կրկին զանգեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0328,Նա կրկին զանգեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0329,Նա կրկին զանգեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0330,Նա կրկին զանգեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0331,Նա դուռը փակեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0332,Նա դուռը փակեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0333,Նա դուռը փակեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0334,Նա դուռը փակեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0335,Նա դուռը փակեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0336,Նա դուռը փակեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0337,Նա դուռը փակեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0338,Նա դուռը փակեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0339,Նա դուռը փակեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0340,Նա դուռը փակեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0341,Նա նամակը կարդաց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0342,Նա նամակը կարդաց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0343,Նա նամակը կարդաց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0344,Նա նամակը կարդաց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0345,Նա նամակը կարդաց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0346,Նա նամակը կարդաց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0347,Նա նամակը կարդաց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0348,Նա նամակը կարդաց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0349,Նա նամակը կարդաց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0350,Նա նամակը կարդաց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0351,Նա հարցին պատասխանեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0352,Նա հարցին պատասխանեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0353,Նա հարցին պատասխանեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0354,Նա հարցին պատասխանեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0355,Նա հարցին պատասխանեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0356,Նա հարցին պատասխանեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0357,Նա հարցին պատասխանեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0358,Նա հարցին պատասխանեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0359,Նա հարցին պատասխանեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0360,Նա հարցին պատասխանեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0361,Նա մեզ սպասեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0362,Նա մեզ սպասեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0363,Նա մեզ սպասեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0364,Նա մեզ սպասեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0365,Նա մեզ սպասեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0366,Նա մեզ սպասեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0367,Նա մեզ սպասեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0368,Նա մեզ սպասեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0369,Նա մեզ սպասեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0370,Նա մեզ սպասեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0371,Նա ճանապարհը ցույց տվեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0372,Նա ճանապարհը ցույց տվեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0373,Նա ճանապարհը ցույց տվեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0374,Նա ճանապարհը ցույց տվեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0375,Նա ճանապարհը ցույց տվեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0376,Նա ճանապարհը ցույց տվեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0377,Նա ճանապարհը ցույց տվեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0378,Նա ճանապարհը ցույց տվեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0379,Նա ճանապարհը ցույց տվեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0380,Նա ճանապարհը ցույց տվեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0381,Նա խոստումը պահեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0382,Նա խոստումը պահեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0383,Նա խոստումը պահեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0384,Նա խոստումը պահեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0385,Նա խոստումը պահեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0386,Նա խոստումը պահեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0387,Նա խոստումը պահեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0388,Նա խոստումը պահեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0389,Նա խոստումը պահեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0390,Նա խոստումը պահեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0391,Նա ժամանակին հասավ առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0392,Նա ժամանակին հասավ մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0393,Նա ժամանակին հասավ երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0394,Նա ժամանակին հասավ քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0395,Նա ժամանակին հասավ շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0396,Նա ժամանակին հասավ մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0397,Նա ժամանակին հասավ առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0398,Նա ժամանակին հասավ աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0399,Նա ժամանակին հասավ բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0400,Նա ժամանակին հասավ առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0401,Մենք այսօր շուտ ենք եկել առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0402,Մենք այսօր շուտ ենք եկել մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0403,Մենք այսօր շուտ ենք եկել երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0404,Մենք այսօր շուտ ենք եկել քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0405,Մենք այսօր շուտ ենք եկել շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0406,Մենք այսօր շուտ ենք եկել մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0407,Մենք այսօր շուտ ենք եկել առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0408,Մենք այսօր շուտ ենք եկել աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0409,Մենք այսօր շուտ ենք եկել բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0410,Մենք այսօր շուտ ենք եկել առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0411,Մենք հիմա տուն ենք գնում առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0412,Մենք հիմա տուն ենք գնում մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0413,Մենք հիմա տուն ենք գնում երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0414,Մենք հիմա տուն ենք գնում քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0415,Մենք հիմա տուն ենք գնում շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0416,Մենք հիմա տուն ենք գնում մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0417,Մենք հիմա տուն ենք գնում առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0418,Մենք հիմա տուն ենք գնում աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0419,Մենք հիմա տուն ենք գնում բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0420,Մենք հիմա տուն ենք գնում առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0421,Մենք կրկին զանգեցինք առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0422,Մենք կրկին զանգեցինք մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0423,Մենք կրկին զանգեցինք երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0424,Մենք կրկին զանգեցինք քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0425,Մենք կրկին զանգեցինք շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0426,Մենք կրկին զանգեցինք մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0427,Մենք կրկին զանգեցինք առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0428,Մենք կրկին զանգեցինք աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0429,Մենք կրկին զանգեցինք բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0430,Մենք կրկին զանգեցինք առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0431,Մենք դուռը փակեցինք առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0432,Մենք դուռը փակեցինք մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0433,Մենք դուռը փակեցինք երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0434,Մենք դուռը փակեցինք քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0435,Մենք դուռը փակեցինք շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0436,Մենք դուռը փակեցինք մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0437,Մենք դուռը փակեցինք առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0438,Մենք դուռը փակեցինք աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0439,Մենք դուռը փակեցինք բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0440,Մենք դուռը փակեցինք առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0441,Մենք նամակը կարդացինք առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0442,Մենք նամակը կարդացինք մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0443,Մենք նամակը կարդացինք երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0444,Մենք նամակը կարդացինք քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0445,Մենք նամակը կարդացինք շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0446,Մենք նամակը կարդացինք մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0447,Մենք նամակը կարդացինք առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0448,Մենք նամակը կարդացինք աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0449,Մենք նամակը կարդացինք բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0450,Մենք նամակը կարդացինք առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0451,Մենք հարցին պատասխանեցինք առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0452,Մենք հարցին պատասխանեցինք մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0453,Մենք հարցին պատասխանեցինք երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0454,Մենք հարցին պատասխանեցինք քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0455,Մենք հարցին պատասխանեցինք շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0456,Մենք հարցին պատասխանեցինք մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0457,Մենք հարցին պատասխանեցինք առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0458,Մենք հարցին պատասխանեցինք աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0459,Մենք հարցին պատասխանեցինք բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0460,Մենք հարցին պատասխանեցինք առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0461,Մենք ձեզ սպասեցինք առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0462,Մենք ձեզ սպասեցինք մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0463,Մենք ձեզ սպասեցինք երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0464,Մենք ձեզ սպասեցինք քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0465,Մենք ձեզ սպասեցինք շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0466,Մենք ձեզ սպասեցինք մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0467,Մենք ձեզ սպասեցինք առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0468,Մենք ձեզ սպասեցինք աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0469,Մենք ձեզ սպասեցինք բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0470,Մենք ձեզ սպասեցինք առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0471,Մենք գործը ավարտեցինք առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0472,Մենք գործը ավարտեցինք մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0473,Մենք գործը ավարտեցինք երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0474,Մենք գործը ավարտեցինք քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0475,Մենք գործը ավարտեցինք շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0476,Մենք գործը ավարտեցինք մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0477,Մենք գործը ավարտեցինք առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0478,Մենք գործը ավարտեցինք աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0479,Մենք գործը ավարտեցինք բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0480,Մենք գործը ավարտեցինք առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0481,Մենք որոշումը փոխեցինք առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0482,Մենք որոշումը փոխեցինք մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0483,Մենք որոշումը փոխեցինք երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0484,Մենք որոշումը փոխեցինք քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0485,Մենք որոշումը փոխեցինք շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0486,Մենք որոշումը փոխեցինք մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0487,Մենք որոշումը փոխեցինք առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0488,Մենք որոշումը փոխեցինք աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0489,Մենք որոշումը փոխեցինք բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0490,Մենք որոշումը փոխեցինք առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0491,Մենք ժամանակին հասանք առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0492,Մենք ժամանակին հասանք մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0493,Մենք ժամանակին հասանք երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0494,Մենք ժամանակին հասանք քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0495,Մենք ժամանակին հասանք շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0496,Մենք ժամանակին հասանք մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0497,Մենք ժամանակին հասանք առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0498,Մենք ժամանակին հասանք աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0499,Մենք ժամանակին հասանք բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0500,Մենք ժամանակին հասանք առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0501,Արսենը այսօր շուտ եկավ առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0502,Արսենը այսօր շուտ եկավ մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0503,Արսենը այսօր շուտ եկավ երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0504,Արսենը այսօր շուտ եկավ քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0505,Արսենը այսօր շուտ եկավ շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0506,Արսենը այսօր շուտ եկավ մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0507,Արսենը այսօր շուտ եկավ առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0508,Արսենը այսօր շուտ եկավ աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0509,Արսենը այսօր շուտ եկավ բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0510,Արսենը այսօր շուտ եկավ առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0511,Մարիամը հիմա տուն է գնում առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0512,Մարիամը հիմա տուն է գնում մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0513,Մարիամը հիմա տուն է գնում երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0514,Մարիամը հիմա տուն է գնում քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0515,Մարիամը հիմա տուն է գնում շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0516,Մարիամը հիմա տուն է գնում մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0517,Մարիամը հիմա տուն է գնում առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0518,Մարիամը հիմա տուն է գնում աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0519,Մարիամը հիմա տուն է գնում բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0520,Մարիամը հիմա տուն է գնում առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0521,Հայկը կրկին զանգեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0522,Հայկը կրկին զանգեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0523,Հայկը կրկին զանգեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0524,Հայկը կրկին զանգեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0525,Հայկը կրկին զանգեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0526,Հայկը կրկին զանգեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0527,Հայկը կրկին զանգեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0528,Հայկը կրկին զանգեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0529,Հայկը կրկին զանգեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0530,Հայկը կրկին զանգեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0531,Աննան դուռը փակեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0532,Աննան դուռը փակեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0533,Աննան դուռը փակեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0534,Աննան դուռը փակեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0535,Աննան դուռը փակեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0536,Աննան դուռը փակեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0537,Աննան դուռը փակեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0538,Աննան դուռը փակեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0539,Աննան դուռը փակեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0540,Աննան դուռը փակեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0541,իմ ընկերը նամակը կարդաց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0542,իմ ընկերը նամակը կարդաց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0543,իմ ընկերը նամակը կարդաց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0544,իմ ընկերը նամակը կարդաց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0545,իմ ընկերը նամակը կարդաց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0546,իմ ընկերը նամակը կարդաց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0547,իմ ընկերը նամակը կարդաց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0548,իմ ընկերը նամակը կարդաց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0549,իմ ընկերը նամակը կարդաց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0550,իմ ընկերը նամակը կարդաց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0551,մեր ընտանիքը որոշումը փոխեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0552,մեր ընտանիքը որոշումը փոխեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0553,մեր ընտանիքը որոշումը փոխեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0554,մեր ընտանիքը որոշումը փոխեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0555,մեր ընտանիքը որոշումը փոխեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0556,մեր ընտանիքը որոշումը փոխեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0557,մեր ընտանիքը որոշումը փոխեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0558,մեր ընտանիքը որոշումը փոխեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0559,մեր ընտանիքը որոշումը փոխեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0560,մեր ընտանիքը որոշումը փոխեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0561,այդ մարդը հարցին պատասխանեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0562,այդ մարդը հարցին պատասխանեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0563,այդ մարդը հարցին պատասխանեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0564,այդ մարդը հարցին պատասխանեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0565,այդ մարդը հարցին պատասխանեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0566,այդ մարդը հարցին պատասխանեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0567,այդ մարդը հարցին պատասխանեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0568,այդ մարդը հարցին պատասխանեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0569,այդ մարդը հարցին պատասխանեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0570,այդ մարդը հարցին պատասխանեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0571,երեխան հանգիստ ժպտաց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0572,երեխան հանգիստ ժպտաց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0573,երեխան հանգիստ ժպտաց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0574,երեխան հանգիստ ժպտաց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0575,երեխան հանգիստ ժպտաց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0576,երեխան հանգիստ ժպտաց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0577,երեխան հանգիստ ժպտաց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0578,երեխան հանգիստ ժպտաց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0579,երեխան հանգիստ ժպտաց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0580,երեխան հանգիստ ժպտաց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0581,ուսուցիչը դասը սկսեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0582,ուսուցիչը դասը սկսեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0583,ուսուցիչը դասը սկսեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0584,ուսուցիչը դասը սկսեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0585,ուսուցիչը դասը սկսեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0586,ուսուցիչը դասը սկսեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0587,ուսուցիչը դասը սկսեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0588,ուսուցիչը դասը սկսեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0589,ուսուցիչը դասը սկսեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0590,ուսուցիչը դասը սկսեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0591,բժիշկը լուրը հաստատեց առանց շտապելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0592,բժիշկը լուրը հաստատեց մեր խնդրանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0593,բժիշկը լուրը հաստատեց երեկոյան ժամին։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0594,բժիշկը լուրը հաստատեց քիչ առաջ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0595,բժիշկը լուրը հաստատեց շատ հանգիստ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0596,բժիշկը լուրը հաստատեց մի քանի րոպե անց։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0597,բժիշկը լուրը հաստատեց առավոտյան։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0598,բժիշկը լուրը հաստատեց աշխատանքից հետո։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0599,բժիշկը լուրը հաստատեց բոլորի ներկայությամբ։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0600,բժիշկը լուրը հաստատեց առանց երկար մտածելու։,neutral,"բնական, հանգիստ խոսք",armenian_tts_phrase_pack_1000.csv
+s0602,Մի՛ խոսիր ինձ հետ այդպես։,angry,"կտրուկ, լարված, բայց առանց գոռալու",armenian_tts_phrase_pack_1000.csv
+s0607,Այստեղից դո՛ւրս գնա։,angry,"կտրուկ, լարված, բայց առանց գոռալու",armenian_tts_phrase_pack_1000.csv
+s0608,Մի՛ մոտեցիր ինձ։,angry,"կտրուկ, լարված, բայց առանց գոռալու",armenian_tts_phrase_pack_1000.csv
+s0611,Ինչո՞ւ նորից նույն բանը արեցիր։,angry,"կտրուկ, լարված, բայց առանց գոռալու",armenian_tts_phrase_pack_1000.csv
+s0614,Մի՛ փորձիր արդարանալ։,angry,"կտրուկ, լարված, բայց առանց գոռալու",armenian_tts_phrase_pack_1000.csv
+s0617,Բավական է։,angry,"կտրուկ, լարված, բայց առանց գոռալու",armenian_tts_phrase_pack_1000.csv
+s0701,Ես չգիտեմ՝ ինչ անել։,sad,"դանդաղ, մեղմ, ծանր",armenian_tts_phrase_pack_1000.csv
+s0802,Մի՛ մոտեցիր։,scared,"լարված, զգուշավոր",armenian_tts_phrase_pack_1000.csv
+s0809,Մի՛ բացիր պատուհանը։,scared,"լարված, զգուշավոր",armenian_tts_phrase_pack_1000.csv
+s0818,Մի՛ նայիր ետ։,scared,"լարված, զգուշավոր",armenian_tts_phrase_pack_1000.csv
+s0967,Լռիր և լսիր ինձ։,urgent,կարճ ու կտրուկ,armenian_tts_phrase_pack_1000.csv
